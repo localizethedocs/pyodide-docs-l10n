@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-28 17:51+0000\n"
+"POT-Creation-Date: 2026-11-30 21:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,7 +35,7 @@ msgid ""
 "pack) is a package bundler for Pyodide"
 msgstr ""
 
-#: ../../../usage/api/pyodide-cli.md:0
+#: ../../../usage/api/pyodide-cli.md:7
 msgid "pyodide"
 msgstr ""
 
@@ -96,8 +96,8 @@ msgstr ""
 msgid "Path to the directory containing the shared libraries."
 msgstr ""
 
-#: ../../../pyodide app copy:0 exports:0 imports:0 repair:0 build-recipes:0
-#: main:0
+#: ../../../pyodide app copy:0 exports:0 imports:0 repair:0 build:0
+#: build-recipes:0 py-compile:0 venv:0
 msgid "default"
 msgstr ""
 
@@ -111,12 +111,20 @@ msgid ""
 "the input file)"
 msgstr ""
 
+#: ../../../pyodide app copy:1 repair:1
+msgid "Mangle copied shared-library names using their source content hash."
+msgstr ""
+
+#: ../../../pyodide app copy:1 repair:1
+msgid "``True``"
+msgstr ""
+
 #: ../../../usage/api/pyodide-cli.md:0
 msgid "Arguments"
 msgstr ""
 
-#: ../../../pyodide app copy:1 exports:1 get:1 imports:1 pypi:1 repair:1 show:1
-#: use:1 main:1
+#: ../../../pyodide app copy:1 exports:1 imports:1 repair:1 show:1 config get:1
+#: py-compile:1 skeleton pypi:1 venv:1 xbuildenv use:1
 msgid "Required argument"
 msgstr ""
 
@@ -168,353 +176,124 @@ msgstr ""
 msgid "pyodide app show [OPTIONS] WHEEL_OR_SO_FILE"
 msgstr ""
 
-#: ../../../pyodide app:1
-msgid "Clean build artifacts."
-msgstr ""
-
-#: ../../../pyodide app recipes:1
-msgid "Remove build artifacts for recipe packages."
+#: ../../../pyodide build:1
+msgid "Use pypa/build to build a Python package from source, pypi or url."
 msgstr ""
 
 #: ../../../usage/api/pyodide-cli.md:0
 msgid ""
-"TARGETS: Packages or tags (tag:<name>) to clean. Defaults to all packages."
+"SOURCE_LOCATION: Build source, can be source folder, pypi version "
+"specification,"
 msgstr ""
 
-#: ../../../pyodide app recipes:1
-msgid "pyodide app recipes [OPTIONS] [TARGETS]..."
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "or url to a source dist archive or wheel file. If this is blank, it"
 msgstr ""
 
-#: ../../../pyodide app recipes:1
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "will build the current directory."
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid "pyodide build [OPTIONS] [SOURCE_LOCATION]"
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid "which directory should the output be placed into?"
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid "Build a list of package requirements from a requirements.txt file"
+msgstr ""
+
+#: ../../../pyodide build:1
 msgid ""
-"Directory containing package recipes. Defaults to <pyodide root>/packages."
+"Which symbols to export when linking .so files. Choices: 'pyinit' (only "
+"PyInit_<module>), 'requested' (default, symbols requested by the build "
+"system), 'whole_archive' (all symbols from all archives), or a comma-"
+"separated list of symbol names."
 msgstr ""
 
-#: ../../../pyodide app recipes:1
+#: ../../../pyodide build:1
+msgid "Fetch dependencies from pypi and build them too."
+msgstr ""
+
+#: ../../../pyodide build:1
 msgid ""
-"Directory where package build artifacts are stored. Defaults to recipe "
-"directory."
+"Output list of resolved dependencies to a file in requirements.txt format"
 msgstr ""
 
-#: ../../../pyodide app recipes:1
-msgid "Optional argument(s)"
+#: ../../../pyodide build:1
+msgid ""
+"Skip building or resolving a single dependency, or a pyodide-lock.json file. "
+"Use multiple times or provide a comma separated list to skip multiple "
+"dependencies."
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid "Don't build dependencies that are built into the pyodide distribution."
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid "Compression level to use for the created zip file"
+msgstr ""
+
+#: ../../../pyodide build:1 build-recipes:1 py-compile:1
+msgid "``6``"
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid ""
+"Disable building the project in an isolated virtual environment. Build "
+"dependencies must be installed separately when this option is used"
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid ""
+"Do not check that the build dependencies are installed. This option is only "
+"useful when used with --no-isolation."
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid ""
+"Settings to pass to the backend. Works same as the --config-setting option "
+"of pypa/build."
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid ""
+"Path to the cross-build environment directory (default: resolved from config "
+"or platformdirs cache)."
+msgstr ""
+
+#: ../../../pyodide build:1 build-recipes:1 build-recipes-no-deps:1
+msgid "Skip automatic installation of Emscripten if not found."
+msgstr ""
+
+#: ../../../pyodide build:1
+msgid ""
+"Increase build verbosity. Use -v for verbose output, -vv for very verbose "
+"output."
+msgstr ""
+
+#: ../../../pyodide build:1 xbuildenv install:1 uninstall:1
+msgid "Optional argument"
 msgstr ""
 
 #: ../../../usage/api/pyodide-cli.md:0
 msgid "Environment variables"
 msgstr ""
 
-#: ../../../pyodide app recipes:1 build-recipes:1 build-recipes-no-deps:1
-msgid "Provide a default for :option:`--build-dir`"
+#: ../../../pyodide build:1
+msgid "Provide a default for :option:`--exports`"
 msgstr ""
 
-#: ../../../pyodide app:1
-msgid "Manage config variables used in pyodide."
+#: ../../../pyodide build:1
+msgid "Provide a default for :option:`--xbuildenv-path`"
 msgstr ""
 
-#: ../../../pyodide app get:1
-msgid "Get a value of a single config variable used in pyodide."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid ""
-"CONFIG_VAR: A config variable to get. Use `list` to see all possible values."
-msgstr ""
-
-#: ../../../pyodide app get:1
-msgid "pyodide app get [OPTIONS] CONFIG_VAR"
-msgstr ""
-
-#: ../../../pyodide app list:1
-msgid "List config variables used in pyodide."
-msgstr ""
-
-#: ../../../pyodide app list:1
-msgid "pyodide app list [OPTIONS]"
-msgstr ""
-
-#: ../../../pyodide app:1
-msgid "Add a new package build recipe or update an existing recipe."
-msgstr ""
-
-#: ../../../pyodide app disable:1
-msgid "Disable packages."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "NAMES: Package names to disable."
-msgstr ""
-
-#: ../../../pyodide app disable:1
-msgid "pyodide app disable [OPTIONS] NAMES..."
-msgstr ""
-
-#: ../../../pyodide app disable:1
-msgid "Comment to explain why it was disabled."
-msgstr ""
-
-#: ../../../pyodide app disable:1 enable:1 pin:1 pypi:1
-msgid ""
-"The directory containing the recipe of packages. If not specified, the "
-"default is ``<cwd>/packages``."
-msgstr ""
-
-#: ../../../pyodide app disable:1 enable:1 pin:1 build-recipes:1
-#: build-recipes-no-deps:1 main add-wheels:1
-msgid "Required argument(s)"
-msgstr ""
-
-#: ../../../pyodide app enable:1
-msgid "Enable packages."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "NAMES: Package names to enable."
-msgstr ""
-
-#: ../../../pyodide app enable:1
-msgid "pyodide app enable [OPTIONS] NAMES..."
-msgstr ""
-
-#: ../../../pyodide app pin:1
-msgid "Pin packages."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "NAMES: Package names to pin."
-msgstr ""
-
-#: ../../../pyodide app pin:1
-msgid "pyodide app pin [OPTIONS] NAMES..."
-msgstr ""
-
-#: ../../../pyodide app pin:1
-msgid "Comment to explain why it was pinned."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "Create a new package recipe from PyPI or update an existing recipe."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "NAME: Package name on PyPI."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "pyodide app pypi [OPTIONS] NAME"
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "Update an existing recipe instead of creating a new one."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "Force update the package even if it contains patches."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "Force update the package even if is pinned."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid ""
-"The version of the package, if not specified, latest version will be used."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid ""
-"Which source format is preferred. Options are wheel or sdist. If not "
-"specified, then either a wheel or an sdist will be used."
-msgstr ""
-
-#: ../../../pyodide app pypi:0
-msgid "options"
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "wheel | sdist"
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "The github username to use as the maintainer."
-msgstr ""
-
-#: ../../../pyodide app pypi:1
-msgid "Set the maintainer from 'gh auth status'. Requires gh cli."
-msgstr ""
-
-#: ../../../pyodide app:1
-msgid "Manage cross-build environment for building packages for Pyodide."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "Install cross-build environment."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid ""
-"The installed environment is the same as the one that would result from "
-"`PYODIDE_PACKAGES='scipy' make` except that it is much faster. The goal is "
-"to enable out-of-tree builds for binary packages that depend on numpy or "
-"scipy."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "VERSION: version of cross-build environment to install (optional)"
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "pyodide app install [OPTIONS] [VERSION]"
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid ""
-"destination to download cross-build environment directory to (default: "
-"resolved from config or platformdirs cache)."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "URL to download cross-build environment from."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "force installation even if the version is not compatible."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "install a nightly cross-build environment instead of a stable release."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid ""
-"install the debug variant of the cross-build environment. Combine with --"
-"nightly to install the nightly debug variant."
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid ""
-"Deprecated, no-op. Cross-build packages are installed lazily when required "
-"by build dependencies."
-msgstr ""
-
-#: ../../../pyodide app install:1 uninstall:1 main:1
-msgid "Optional argument"
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "Provide a default for :option:`--path`"
-msgstr ""
-
-#: ../../../pyodide app install:1
-msgid "Provide a default for :option:`--skip-cross-build-packages`"
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid "Install Emscripten SDK into the cross-build environment."
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid ""
-"This command clones the emsdk repository, installs and activates the "
-"specified Emscripten version, and applies Pyodide-specific patches."
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid ""
-"If the requested version is already installed, the command is a no-op unless "
-"--force is passed."
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid "pyodide app install-emscripten [OPTIONS]"
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid "Emscripten version corresponding to the target Pyodide version"
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid "Pyodide cross-env path"
-msgstr ""
-
-#: ../../../pyodide app install-emscripten:1
-msgid "force reinstallation even if the same version is already installed."
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid "Search for available versions of cross-build environment."
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid "pyodide app search [OPTIONS]"
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid ""
-"path to cross-build environment metadata file. It can be a URL or a local "
-"file. If not given, the default metadata file is used."
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid "search all versions, without filtering out incompatible ones."
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid "search nightly releases instead of stable ones."
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid ""
-"search debug releases. Searches stable-debug by default. Combine with --"
-"nightly to search nightly-debug releases."
-msgstr ""
-
-#: ../../../pyodide app search:1
-msgid "output results in JSON format."
-msgstr ""
-
-#: ../../../pyodide app uninstall:1
-msgid "Uninstall cross-build environment."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "VERSION: version of cross-build environment to uninstall (optional)"
-msgstr ""
-
-#: ../../../pyodide app uninstall:1
-msgid "pyodide app uninstall [OPTIONS] [VERSION]"
-msgstr ""
-
-#: ../../../pyodide app uninstall:1 use:1 version:1 versions:1
-msgid "path to cross-build environment directory."
-msgstr ""
-
-#: ../../../pyodide app use:1
-msgid "Select a version of cross-build environment to use."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "VERSION: version of cross-build environment to use (required)"
-msgstr ""
-
-#: ../../../pyodide app use:1
-msgid "pyodide app use [OPTIONS] VERSION"
-msgstr ""
-
-#: ../../../pyodide app version:1
-msgid "Print current version of cross-build environment."
-msgstr ""
-
-#: ../../../pyodide app version:1
-msgid "pyodide app version [OPTIONS]"
-msgstr ""
-
-#: ../../../pyodide app versions:1
-msgid "Print all installed versions of cross-build environment."
-msgstr ""
-
-#: ../../../pyodide app versions:1
-msgid "pyodide app versions [OPTIONS]"
+#: ../../../pyodide build:1 build-recipes:1 build-recipes-no-deps:1
+msgid "Provide a default for :option:`--skip-emscripten-install`"
 msgstr ""
 
 #: ../../../pyodide build-recipes:1
@@ -556,8 +335,8 @@ msgstr ""
 
 #: ../../../pyodide build-recipes:1
 msgid ""
-"If true, extract the METADATA file from the built wheels to a matching ``*."
-"whl.metadata`` file. If false, no ``*.whl.metadata`` file is produced."
+"If true, extract the METADATA file from the built wheels to a matching "
+"``*.whl.metadata`` file. If false, no ``*.whl.metadata`` file is produced."
 msgstr ""
 
 #: ../../../pyodide build-recipes:1
@@ -604,24 +383,21 @@ msgid ""
 "Level of zip compression to apply when installing. 0 means no compression."
 msgstr ""
 
-#: ../../../pyodide build-recipes:1 main:1
-msgid "``6``"
-msgstr ""
-
 #: ../../../pyodide build-recipes:1 build-recipes-no-deps:1
 msgid "Remove the build directory after a successful build of each package."
 msgstr ""
 
-#: ../../../pyodide build-recipes:1 build-recipes-no-deps:1 main:1
-msgid "Skip automatic installation of Emscripten if not found."
+#: ../../../pyodide build-recipes:1 build-recipes-no-deps:1 main add-wheels:1
+#: skeleton disable:1 enable:1 pin:1
+msgid "Required argument(s)"
+msgstr ""
+
+#: ../../../pyodide build-recipes:1 build-recipes-no-deps:1 clean recipes:1
+msgid "Provide a default for :option:`--build-dir`"
 msgstr ""
 
 #: ../../../pyodide build-recipes:1
 msgid "Provide a default for :option:`--compression-level`"
-msgstr ""
-
-#: ../../../pyodide build-recipes:1 build-recipes-no-deps:1 main:1
-msgid "Provide a default for :option:`--skip-emscripten-install`"
 msgstr ""
 
 #: ../../../pyodide build-recipes-no-deps:1
@@ -642,204 +418,69 @@ msgstr ""
 msgid "Don't setup rust environment when building a rust package"
 msgstr ""
 
-#: ../../../pyodide main:1
-msgid "Use pypa/build to build a Python package from source, pypi or url."
+#: ../../../pyodide clean:1
+msgid "Clean build artifacts."
+msgstr ""
+
+#: ../../../pyodide clean:1
+msgid "pyodide clean [OPTIONS] COMMAND [ARGS]..."
+msgstr ""
+
+#: ../../../pyodide clean recipes:1
+msgid "Remove build artifacts for recipe packages."
 msgstr ""
 
 #: ../../../usage/api/pyodide-cli.md:0
 msgid ""
-"SOURCE_LOCATION: Build source, can be source folder, pypi version "
-"specification,"
+"TARGETS: Packages or tags (tag:<name>) to clean. Defaults to all packages."
+msgstr ""
+
+#: ../../../pyodide clean recipes:1
+msgid "pyodide clean recipes [OPTIONS] [TARGETS]..."
+msgstr ""
+
+#: ../../../pyodide clean recipes:1
+msgid ""
+"Directory containing package recipes. Defaults to <pyodide root>/packages."
+msgstr ""
+
+#: ../../../pyodide clean recipes:1
+msgid ""
+"Directory where package build artifacts are stored. Defaults to recipe "
+"directory."
+msgstr ""
+
+#: ../../../pyodide clean recipes:1
+msgid "Optional argument(s)"
+msgstr ""
+
+#: ../../../pyodide config:1
+msgid "Manage config variables used in pyodide."
+msgstr ""
+
+#: ../../../pyodide config:1
+msgid "pyodide config [OPTIONS] COMMAND [ARGS]..."
+msgstr ""
+
+#: ../../../pyodide config get:1
+msgid "Get a value of a single config variable used in pyodide."
 msgstr ""
 
 #: ../../../usage/api/pyodide-cli.md:0
-msgid "or url to a source dist archive or wheel file. If this is blank, it"
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "will build the current directory."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "pyodide main [OPTIONS] [SOURCE_LOCATION]"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "which directory should the output be placed into?"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Build a list of package requirements from a requirements.txt file"
-msgstr ""
-
-#: ../../../pyodide main:1
 msgid ""
-"Which symbols to export when linking .so files. Choices: 'pyinit' (only "
-"PyInit_<module>), 'requested' (default, symbols requested by the build "
-"system), 'whole_archive' (all symbols from all archives), or a comma-"
-"separated list of symbol names."
+"CONFIG_VAR: A config variable to get. Use `list` to see all possible values."
 msgstr ""
 
-#: ../../../pyodide main:1
-msgid "Fetch dependencies from pypi and build them too."
+#: ../../../pyodide config get:1
+msgid "pyodide config get [OPTIONS] CONFIG_VAR"
 msgstr ""
 
-#: ../../../pyodide main:1
-msgid ""
-"Output list of resolved dependencies to a file in requirements.txt format"
+#: ../../../pyodide config list:1
+msgid "List config variables used in pyodide."
 msgstr ""
 
-#: ../../../pyodide main:1
-msgid ""
-"Skip building or resolving a single dependency, or a pyodide-lock.json file. "
-"Use multiple times or provide a comma separated list to skip multiple "
-"dependencies."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Don't build dependencies that are built into the pyodide distribution."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Compression level to use for the created zip file"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Disable building the project in an isolated virtual environment. Build "
-"dependencies must be installed separately when this option is used"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Do not check that the build dependencies are installed. This option is only "
-"useful when used with --no-isolation."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Settings to pass to the backend. Works same as the --config-setting option "
-"of pypa/build."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Path to the cross-build environment directory (default: resolved from config "
-"or platformdirs cache)."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Increase build verbosity. Use -v for verbose output, -vv for very verbose "
-"output."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Provide a default for :option:`--exports`"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Provide a default for :option:`--xbuildenv-path`"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Compile .py files to .pyc in a wheel, a zip file, or a folder with wheels or "
-"zip files."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"If the provided folder contains the `pyodide-lock.json` file, it will be "
-"rewritten with the updated wheel / zip file paths and sha256 checksums."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "PATH: Path to the input wheel or a folder with wheels or zip files."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "pyodide main [OPTIONS] PATH"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Silent mode, do not print anything."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Keep the original wheel / zip file."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Compression level to use for the created zip file."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"List of files to exclude from compilation, works only for directories. "
-"Defaults to no files."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Create a Pyodide virtual environment."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Additionally, this interface supports a subset of the arguments that "
-"`virtualenv` supports, with some minor differences for Pyodide "
-"compatibility. Please note that passing extra options is experimental and "
-"may be subject to change."
-msgstr ""
-
-#: ../../../usage/api/pyodide-cli.md:0
-msgid "DEST: directory to create virtualenv at"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "pyodide main [OPTIONS] DEST"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Remove the destination directory if it exists."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Don't create VCS ignore directive in the destination directory."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Disable download of the latest pip/setuptools from PyPI."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Enable download of the latest pip/setuptools from PyPI."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "A path containing wheels to extend the internal wheel list."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Version of pip to install as seed: embed, bundle, or exact version."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "``'bundle'``"
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid ""
-"Version of setuptools to install as seed: embed, bundle, none or exact "
-"version."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Do not install setuptools."
-msgstr ""
-
-#: ../../../pyodide main:1
-msgid "Disable the periodic update of the embedded wheels."
+#: ../../../pyodide config list:1
+msgid "pyodide config list [OPTIONS]"
 msgstr ""
 
 #: ../../../pyodide main:1
@@ -897,4 +538,383 @@ msgstr ""
 msgid ""
 "Base url which will be appended to the wheel location. Use this if you are "
 "hosting these wheels on a different server to core pyodide packages"
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid ""
+"Compile .py files to .pyc in a wheel, a zip file, or a folder with wheels or "
+"zip files."
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid ""
+"If the provided folder contains the `pyodide-lock.json` file, it will be "
+"rewritten with the updated wheel / zip file paths and sha256 checksums."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "PATH: Path to the input wheel or a folder with wheels or zip files."
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid "pyodide py-compile [OPTIONS] PATH"
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid "Silent mode, do not print anything."
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid "Keep the original wheel / zip file."
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid "Compression level to use for the created zip file."
+msgstr ""
+
+#: ../../../pyodide py-compile:1
+msgid ""
+"List of files to exclude from compilation, works only for directories. "
+"Defaults to no files."
+msgstr ""
+
+#: ../../../pyodide skeleton:1
+msgid "Add a new package build recipe or update an existing recipe."
+msgstr ""
+
+#: ../../../pyodide skeleton:1
+msgid "pyodide skeleton [OPTIONS] COMMAND [ARGS]..."
+msgstr ""
+
+#: ../../../pyodide skeleton disable:1
+msgid "Disable packages."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "NAMES: Package names to disable."
+msgstr ""
+
+#: ../../../pyodide skeleton disable:1
+msgid "pyodide skeleton disable [OPTIONS] NAMES..."
+msgstr ""
+
+#: ../../../pyodide skeleton disable:1
+msgid "Comment to explain why it was disabled."
+msgstr ""
+
+#: ../../../pyodide skeleton disable:1 enable:1 pin:1 pypi:1
+msgid ""
+"The directory containing the recipe of packages. If not specified, the "
+"default is ``<cwd>/packages``."
+msgstr ""
+
+#: ../../../pyodide skeleton enable:1
+msgid "Enable packages."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "NAMES: Package names to enable."
+msgstr ""
+
+#: ../../../pyodide skeleton enable:1
+msgid "pyodide skeleton enable [OPTIONS] NAMES..."
+msgstr ""
+
+#: ../../../pyodide skeleton pin:1
+msgid "Pin packages."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "NAMES: Package names to pin."
+msgstr ""
+
+#: ../../../pyodide skeleton pin:1
+msgid "pyodide skeleton pin [OPTIONS] NAMES..."
+msgstr ""
+
+#: ../../../pyodide skeleton pin:1
+msgid "Comment to explain why it was pinned."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "Create a new package recipe from PyPI or update an existing recipe."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "NAME: Package name on PyPI."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "pyodide skeleton pypi [OPTIONS] NAME"
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "Update an existing recipe instead of creating a new one."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "Force update the package even if it contains patches."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "Force update the package even if is pinned."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid ""
+"The version of the package, if not specified, latest version will be used."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid ""
+"Include pre-release and development versions when looking for the latest "
+"version. Has no effect if --version is given."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid ""
+"Which source format is preferred. Options are wheel or sdist. If not "
+"specified, then either a wheel or an sdist will be used."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:0
+msgid "options"
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "wheel | sdist"
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "The github username to use as the maintainer."
+msgstr ""
+
+#: ../../../pyodide skeleton pypi:1
+msgid "Set the maintainer from 'gh auth status'. Requires gh cli."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Create a Pyodide virtual environment."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid ""
+"Additionally, this interface supports a subset of the arguments that "
+"`virtualenv` supports, with some minor differences for Pyodide "
+"compatibility. Please note that passing extra options is experimental and "
+"may be subject to change."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "DEST: directory to create virtualenv at"
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "pyodide venv [OPTIONS] DEST"
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Remove the destination directory if it exists."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Don't create VCS ignore directive in the destination directory."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Disable download of the latest pip/setuptools from PyPI."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Enable download of the latest pip/setuptools from PyPI."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "A path containing wheels to extend the internal wheel list."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Version of pip to install as seed: embed, bundle, or exact version."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "``'bundle'``"
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid ""
+"Version of setuptools to install as seed: embed, bundle, none or exact "
+"version."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Do not install setuptools."
+msgstr ""
+
+#: ../../../pyodide venv:1
+msgid "Disable the periodic update of the embedded wheels."
+msgstr ""
+
+#: ../../../pyodide xbuildenv:1
+msgid "Manage cross-build environment for building packages for Pyodide."
+msgstr ""
+
+#: ../../../pyodide xbuildenv:1
+msgid "pyodide xbuildenv [OPTIONS] COMMAND [ARGS]..."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid "Install cross-build environment."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid ""
+"The installed environment is the same as the one that would result from "
+"`PYODIDE_PACKAGES='scipy' make` except that it is much faster. The goal is "
+"to enable out-of-tree builds for binary packages that depend on numpy or "
+"scipy."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "VERSION: version of cross-build environment to install (optional)"
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid "pyodide xbuildenv install [OPTIONS] [VERSION]"
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid ""
+"destination to download cross-build environment directory to (default: "
+"resolved from config or platformdirs cache)."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid "URL to download cross-build environment from."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid "force installation even if the version is not compatible."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid "install a nightly cross-build environment instead of a stable release."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid ""
+"install the debug variant of the cross-build environment. Combine with --"
+"nightly to install the nightly debug variant."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install:1
+msgid "Provide a default for :option:`--path`"
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid "Install Emscripten SDK into the cross-build environment."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid ""
+"This command clones the emsdk repository, installs and activates the "
+"specified Emscripten version, and applies Pyodide-specific patches."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid ""
+"If the requested version is already installed, the command is a no-op unless "
+"--force is passed."
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid "pyodide xbuildenv install-emscripten [OPTIONS]"
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid "Emscripten version corresponding to the target Pyodide version"
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid "Pyodide cross-env path"
+msgstr ""
+
+#: ../../../pyodide xbuildenv install-emscripten:1
+msgid "force reinstallation even if the same version is already installed."
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid "Search for available versions of cross-build environment."
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid "pyodide xbuildenv search [OPTIONS]"
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid ""
+"path to cross-build environment metadata file. It can be a URL or a local "
+"file. If not given, the default metadata file is used."
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid "search all versions, without filtering out incompatible ones."
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid "search nightly releases instead of stable ones."
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid ""
+"search debug releases. Searches stable-debug by default. Combine with --"
+"nightly to search nightly-debug releases."
+msgstr ""
+
+#: ../../../pyodide xbuildenv search:1
+msgid "output results in JSON format."
+msgstr ""
+
+#: ../../../pyodide xbuildenv uninstall:1
+msgid "Uninstall cross-build environment."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "VERSION: version of cross-build environment to uninstall (optional)"
+msgstr ""
+
+#: ../../../pyodide xbuildenv uninstall:1
+msgid "pyodide xbuildenv uninstall [OPTIONS] [VERSION]"
+msgstr ""
+
+#: ../../../pyodide xbuildenv uninstall:1 use:1 version:1 versions:1
+msgid "path to cross-build environment directory."
+msgstr ""
+
+#: ../../../pyodide xbuildenv use:1
+msgid "Select a version of cross-build environment to use."
+msgstr ""
+
+#: ../../../usage/api/pyodide-cli.md:0
+msgid "VERSION: version of cross-build environment to use (required)"
+msgstr ""
+
+#: ../../../pyodide xbuildenv use:1
+msgid "pyodide xbuildenv use [OPTIONS] VERSION"
+msgstr ""
+
+#: ../../../pyodide xbuildenv version:1
+msgid "Print current version of cross-build environment."
+msgstr ""
+
+#: ../../../pyodide xbuildenv version:1
+msgid "pyodide xbuildenv version [OPTIONS]"
+msgstr ""
+
+#: ../../../pyodide xbuildenv versions:1
+msgid "Print all installed versions of cross-build environment."
+msgstr ""
+
+#: ../../../pyodide xbuildenv versions:1
+msgid "pyodide xbuildenv versions [OPTIONS]"
 msgstr ""
