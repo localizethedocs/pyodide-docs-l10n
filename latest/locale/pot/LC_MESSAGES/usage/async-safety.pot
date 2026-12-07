@@ -1,0 +1,303 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2019-2026, Pyodide contributors and Mozilla
+# This file is distributed under the same license as the Pyodide package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Pyodide 314.1.0.dev0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../usage/async-safety.md:3
+msgid "Thread safety and stack switching"
+msgstr ""
+
+#: ../../../usage/async-safety.md:5
+msgid ""
+"In ordinary single-threaded Python, no other Python code can run in the "
+"middle of a synchronous function, and an asynchronous function can only be "
+"interrupted at an `await` point. Code between two `await`s can safely read "
+"and update shared state. When Pyodide uses stack switching, this is no "
+"longer true: a synchronous function can suspend Python execution and let "
+"other Python code run before it returns. Each call into Python that can "
+"suspend behaves like a thread, and so does each {py:mod}`asyncio` task. We "
+"will call them _virtual threads_."
+msgstr ""
+
+#: ../../../usage/async-safety.md:13
+msgid ""
+"All virtual threads run on one real thread and are scheduled cooperatively, "
+"and they suspend without explicit `await` points. Virtual threads work like "
+"the greenlets of [greenlet](https://greenlet.readthedocs.io) and [gevent]"
+"(https://www.gevent.org)."
+msgstr ""
+
+#: ../../../usage/async-safety.md:18
+msgid ""
+"Any function that is thread safe is automatically virtual thread safe, but "
+"it is possible to make code that is virtual thread safe that is not thread "
+"safe. This is because virtual threads only suspend when calling specific "
+"functions, so it is possible to audit code for suspensions."
+msgstr ""
+
+#: ../../../usage/async-safety.md:23
+msgid "Review of Stack switching"
+msgstr ""
+
+#: ../../../usage/async-safety.md:25
+msgid ""
+"Pyodide runs Python on the JavaScript event loop. Many Python functions "
+"expect to do synchronous IO, but almost all IO in a JavaScript runtime "
+"requires asynchronous functions. To allow synchronous IO to work, Pyodide "
+"uses stack switching. When the JavaScript runtime supports [JavaScript "
+"Promise Integration](https://blog.pyodide.org/posts/jspi/), Pyodide uses it "
+"to allow synchronous functions to block for completion of a promise. They "
+"suspend Python execution and return control to the JavaScript event loop. "
+"The event loop resumes Python execution at some point after the promise is "
+"settled."
+msgstr ""
+
+#: ../../../usage/async-safety.md:35
+msgid "The following operations start a virtual thread:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:37
+msgid "From JavaScript, call:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:38
+msgid "an async Python function"
+msgstr ""
+
+#: ../../../usage/async-safety.md:39
+msgid ""
+"a synchronous Python function with {js:func}"
+"`~pyodide.ffi.PyCallable.callPromising`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:40
+msgid "{js:func}`~pyodide.runPythonAsync`."
+msgstr ""
+
+#: ../../../usage/async-safety.md:41
+msgid "From Python, call:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:42
+msgid "{py:func}`asyncio.gather`,"
+msgstr ""
+
+#: ../../../usage/async-safety.md:43
+msgid "{py:func}`asyncio.create_task`,"
+msgstr ""
+
+#: ../../../usage/async-safety.md:44
+msgid "any other function that starts an asyncio task."
+msgstr ""
+
+#: ../../../usage/async-safety.md:46
+msgid "The following functions suspend Python execution:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:48
+msgid "{py:func}`~pyodide.ffi.run_sync`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:49
+msgid "{py:func}`time.sleep`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:50
+msgid "{py:meth}`loop.run_until_complete() <asyncio.loop.run_until_complete>`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:51
+msgid "{py:func}`asyncio.run`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:52
+msgid ""
+"Blocking socket and TLS operations with {ref}`Node.js sockets <node-socket>`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:53
+msgid "Any other function that calls one of these functions"
+msgstr ""
+
+#: ../../../usage/async-safety.md:55
+msgid ""
+"Calling one of these functions works like a hidden `await`. Consider the "
+"following example:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:58
+msgid ""
+"import asyncio\n"
+"import time\n"
+"\n"
+"async def ticker():\n"
+"    for i in range(3):\n"
+"        print(\"tick\", i)\n"
+"        await asyncio.sleep(0.1)\n"
+"\n"
+"async def main():\n"
+"    task = asyncio.create_task(ticker())\n"
+"    print(\"before sleep\")\n"
+"    time.sleep(1)  # No await, but ticker() runs here\n"
+"    print(\"after sleep\")\n"
+"    await task\n"
+"\n"
+"await main()\n"
+msgstr ""
+
+#: ../../../usage/async-safety.md:77
+msgid ""
+"In native Python, {py:func}`time.sleep` blocks the thread, so `ticker()` "
+"cannot start until `main()` reaches `await task`. With stack switching, "
+"`ticker()` runs while `main()` is suspended in {py:func}`time.sleep`:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:81
+msgid ""
+"# Native Python     # Pyodide with stack switching\n"
+"before sleep        before sleep\n"
+"after sleep         tick 0\n"
+"tick 0              tick 1\n"
+"tick 1              tick 2\n"
+"tick 2              after sleep\n"
+msgstr ""
+
+#: ../../../usage/async-safety.md:90
+msgid "An example of thread unsafety"
+msgstr ""
+
+#: ../../../usage/async-safety.md:92
+msgid ""
+"Here is an example of race conditions caused by mixing thread unsafe code "
+"with stack switching. To exhibit thread unsafety, we start two virtual "
+"threads that manipulate the same data."
+msgstr ""
+
+#: ../../../usage/async-safety.md:96
+msgid ""
+"pyodide.runPython(`\n"
+"  import time\n"
+"\n"
+"  balance = 100\n"
+"\n"
+"  def withdraw(amount):\n"
+"      global balance\n"
+"      current = balance\n"
+"      time.sleep(0.01)  # Suspends, and the other call runs here\n"
+"      balance = current - amount\n"
+"`);\n"
+"const withdraw = pyodide.globals.get(\"withdraw\");\n"
+"await Promise.all([withdraw.callPromising(10), "
+"withdraw.callPromising(20)]);\n"
+"console.log(pyodide.globals.get(\"balance\")); // 80, not 70\n"
+msgstr ""
+
+#: ../../../usage/async-safety.md:113
+msgid "Both calls read the balance before either one writes it:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:129
+msgid "The same happens with tasks started from Python:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:131
+msgid ""
+"import asyncio\n"
+"import time\n"
+"\n"
+"balance = 100\n"
+"\n"
+"async def withdraw(amount):\n"
+"    global balance\n"
+"    current = balance\n"
+"    time.sleep(0.01)  # No await, but other tasks run here\n"
+"    balance = current - amount\n"
+"\n"
+"await asyncio.gather(withdraw(10), withdraw(20))\n"
+"print(balance)  # 80, not 70\n"
+msgstr ""
+
+#: ../../../usage/async-safety.md:147
+msgid ""
+"In native Python, {py:func}`time.sleep` blocks the thread, so each "
+"`withdraw()` task runs to the end before the next one starts, and the "
+"balance is `70`."
+msgstr ""
+
+#: ../../../usage/async-safety.md:150
+msgid "Making it thread safe"
+msgstr ""
+
+#: ../../../usage/async-safety.md:152
+msgid ""
+"To make it thread safe, we need to make it async-safe. The asynchronous "
+"version should be written as follows:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:154
+msgid ""
+"lock = asyncio.Lock()\n"
+"balance = 100\n"
+"\n"
+"async def withdraw_async(amount):\n"
+"    global balance\n"
+"    async with lock:\n"
+"        current = balance\n"
+"        await asyncio.sleep(0.01)\n"
+"        balance = current - amount\n"
+msgstr ""
+
+#: ../../../usage/async-safety.md:166
+msgid ""
+"For the synchronous version, we can't use a normal synchronous {py:class}"
+"`threading.Lock` because all virtual threads run on the same real thread, so "
+"waiting for a {py:class}`threading.Lock` blocks thread forever. Instead we "
+"need a lock that stack switches:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:171
+msgid "The synchronous version requires a stack switching lock:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:172
+msgid ""
+"class Lock:\n"
+"    def __init__(self):\n"
+"        self._lock = asyncio.Lock()\n"
+"\n"
+"    def __enter__(self):\n"
+"        run_sync(self._lock.acquire())\n"
+"\n"
+"    def __exit__(self, *args):\n"
+"        self._lock.release()\n"
+msgstr ""
+
+#: ../../../usage/async-safety.md:184
+msgid "Then we put this lock around the critical section:"
+msgstr ""
+
+#: ../../../usage/async-safety.md:185
+msgid ""
+"lock = Lock()\n"
+"balance = 100\n"
+"\n"
+"def withdraw_sync(amount):\n"
+"    global balance\n"
+"    with lock:\n"
+"        current = balance\n"
+"        time.sleep(0.01)\n"
+"        balance = current - amount\n"
+msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 12:10+0000\n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,9 +35,10 @@ msgstr ""
 #: ../../../../src/py/pyodide/webloop.py:docstring of
 #: pyodide.webloop.PyodideFuture:1:<autosummary>:1
 msgid ""
-"A :py:class:`~asyncio.Future` with extra :js:meth:`~Promise.then`, :js:meth:"
-"`~Promise.catch`, and :js:meth:`finally_() <Promise.finally>` methods based "
-"on the Javascript promise API."
+"A :py:class:`~asyncio.Future` with "
+"extra :js:meth:`~Promise.then`, :js:meth:`~Promise.catch`, "
+"and :js:meth:`finally_() <Promise.finally>` methods based on the Javascript "
+"promise API."
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
@@ -51,8 +52,8 @@ msgstr ""
 #: pyodide.webloop.PyodideFuture:1:<autosummary>:1
 #: pyodide.webloop.PyodideTask:1
 msgid ""
-"Inherits from both :py:class:`~asyncio.Task` and :py:class:`~pyodide.webloop."
-"PyodideFuture`"
+"Inherits from both :py:class:`~asyncio.Task` "
+"and :py:class:`~pyodide.webloop.PyodideFuture`"
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
@@ -81,11 +82,12 @@ msgstr ""
 #: ../../../../src/py/pyodide/webloop.py:docstring of
 #: pyodide.webloop.PyodideFuture:1
 msgid ""
-"A :py:class:`~asyncio.Future` with extra :js:meth:`~Promise.then`, :js:meth:"
-"`~Promise.catch`, and :js:meth:`finally_() <Promise.finally>` methods based "
-"on the Javascript promise API. :py:meth:`~asyncio.loop.create_future` "
-"returns these so in practice all futures encountered in Pyodide should be an "
-"instance of :py:class:`~pyodide.webloop.PyodideFuture`."
+"A :py:class:`~asyncio.Future` with "
+"extra :js:meth:`~Promise.then`, :js:meth:`~Promise.catch`, "
+"and :js:meth:`finally_() <Promise.finally>` methods based on the Javascript "
+"promise API. :py:meth:`~asyncio.loop.create_future` returns these so in "
+"practice all futures encountered in Pyodide should be an instance "
+"of :py:class:`~pyodide.webloop.PyodideFuture`."
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
@@ -93,19 +95,34 @@ msgstr ""
 msgid "Equivalent to ``then(None, onrejected)``"
 msgstr ""
 
-#: ../../../usage/api/python-api/webloop.md:0
-msgid "Parameters"
+#: ../../../../src/py/pyodide/webloop.py:docstring of
+#: pyodide.webloop.PyodideFuture.catch:0 pyodide.webloop.PyodideFuture.then:0
+msgid "Overloads"
 msgstr ""
 
-#: ../../../usage/api/python-api/webloop.md:0
-msgid "Return type"
+#: ../../../../src/py/pyodide/webloop.py:docstring of
+#: pyodide.webloop.PyodideFuture.catch:4
+msgid ""
+"**onrejected** (:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\:py\\:class\\:"
+"\\`BaseException\\`\\]\\, \\:py\\:class\\:"
+"\\`\\~collections.abc.Awaitable\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]\\]`) "
+"→ :sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
 #: pyodide.webloop.PyodideFuture.catch:5
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.webloop."
-"PyodideFuture\\`\\\\ \\\\\\[\\:py\\:data\\:\\`\\~typing.Any\\`\\]`"
+"**onrejected** (:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\:py\\:class\\:"
+"\\`BaseException\\`\\]\\, \\`\\`S\\`\\`\\]`) "
+"→ :sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
+msgstr ""
+
+#: ../../../usage/api/python-api/webloop.md:0
+msgid "Parameters"
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
@@ -115,11 +132,15 @@ msgid ""
 "arguments."
 msgstr ""
 
+#: ../../../usage/api/python-api/webloop.md:0
+msgid "Return type"
+msgstr ""
+
 #: ../../../../src/py/pyodide/webloop.py:docstring of
-#: pyodide.webloop.PyodideFuture.finally_:6
+#: pyodide.webloop.PyodideFuture.finally_:7
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.webloop."
-"PyodideFuture\\`\\\\ \\\\\\[\\`\\`T\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`T\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
@@ -130,7 +151,66 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
-#: pyodide.webloop.PyodideFuture.then:4
+#: pyodide.webloop.PyodideFuture.then:5
+msgid ""
+"**onfulfilled** "
+"(:sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_constant\\:"
+"\\`None\\``), **onrejected** "
+"(:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\:py\\:class\\:"
+"\\`BaseException\\`\\]\\, \\:py\\:class\\:"
+"\\`\\~collections.abc.Awaitable\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]\\]`) "
+"→ :sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
+msgstr ""
+
+#: ../../../../src/py/pyodide/webloop.py:docstring of
+#: pyodide.webloop.PyodideFuture.then:6
+msgid ""
+"**onfulfilled** "
+"(:sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_constant\\:"
+"\\`None\\``), **onrejected** "
+"(:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\:py\\:class\\:"
+"\\`BaseException\\`\\]\\, \\`\\`S\\`\\`\\]`) "
+"→ :sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
+msgstr ""
+
+#: ../../../../src/py/pyodide/webloop.py:docstring of
+#: pyodide.webloop.PyodideFuture.then:7
+msgid ""
+"**onfulfilled** (:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\`\\`T\\`\\`\\]\\, "
+"\\:py\\:class\\:\\`\\~collections.abc.Awaitable\\`\\\\ \\\\\\"
+"[\\`\\`S\\`\\`\\]\\]`), **onrejected** "
+"(:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\:py\\:class\\:"
+"\\`BaseException\\`\\]\\, \\:py\\:class\\:"
+"\\`\\~collections.abc.Awaitable\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]\\] \\| "
+"\\:sphinx\\_autodoc\\_typehints\\_constant\\:\\`None\\``) "
+"= :sphinx_autodoc_typehints_value:`None` "
+"→ :sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
+msgstr ""
+
+#: ../../../../src/py/pyodide/webloop.py:docstring of
+#: pyodide.webloop.PyodideFuture.then:8
+msgid ""
+"**onfulfilled** (:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\`\\`T\\`\\`\\]\\, "
+"\\`\\`S\\`\\`\\]`), **onrejected** "
+"(:sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Callable\\`\\\\ \\\\\\[\\\\\\[\\:py\\:class\\:"
+"\\`BaseException\\`\\]\\, \\`\\`S\\`\\`\\] \\| "
+"\\:sphinx\\_autodoc\\_typehints\\_constant\\:\\`None\\``) "
+"= :sphinx_autodoc_typehints_value:`None` "
+"→ :sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.webloop.PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
+msgstr ""
+
+#: ../../../../src/py/pyodide/webloop.py:docstring of
+#: pyodide.webloop.PyodideFuture.then:11
 msgid ""
 "Returns a new Future which will be marked done when either the onfulfilled "
 "or onrejected callback is completed. If the return value of the executed "
@@ -140,24 +220,17 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
-#: pyodide.webloop.PyodideFuture.then:12
+#: pyodide.webloop.PyodideFuture.then:19
 msgid ""
 "A function called if the Future is fulfilled. This function receives one "
 "argument, the fulfillment value."
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
-#: pyodide.webloop.PyodideFuture.then:15
+#: pyodide.webloop.PyodideFuture.then:22
 msgid ""
 "A function called if the Future is rejected. This function receives one "
 "argument, the rejection value."
-msgstr ""
-
-#: ../../../../src/py/pyodide/webloop.py:docstring of
-#: pyodide.webloop.PyodideFuture.then:18
-msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.webloop."
-"PyodideFuture\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
 msgstr ""
 
 #: ../../../usage/api/python-api/webloop.md:0
@@ -165,7 +238,7 @@ msgid "Returns"
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
-#: pyodide.webloop.PyodideFuture.then:19
+#: pyodide.webloop.PyodideFuture.then:25
 msgid ""
 "A new future to be resolved when the original future is done and the "
 "appropriate callback is also done."
@@ -198,10 +271,10 @@ msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of pyodide.webloop.WebLoop:6
 msgid ""
-":py:meth:`~asyncio.loop.run_forever` and :py:meth:`~asyncio.loop."
-"run_until_complete` cannot block like a normal event loop would because we "
-"only have one thread so blocking would stall the browser event loop and "
-"prevent anything from ever happening."
+":py:meth:`~asyncio.loop.run_forever` "
+"and :py:meth:`~asyncio.loop.run_until_complete` cannot block like a normal "
+"event loop would because we only have one thread so blocking would stall the "
+"browser event loop and prevent anything from ever happening."
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of
