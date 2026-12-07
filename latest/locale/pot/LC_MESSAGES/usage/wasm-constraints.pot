@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 12:10+0000\n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,9 +29,9 @@ msgstr ""
 msgid ""
 "Most of the Python standard library is functional, except for the modules "
 "listed in the sections below. A large part of the CPython test suite passes "
-"except for tests skipped in [`src/tests/python_tests.yaml`](https://github."
-"com/pyodide/pyodide/blob/main/src/tests/python_tests.yaml) or via [patches]"
-"(https://github.com/pyodide/pyodide/tree/main/cpython/patches)."
+"except for tests skipped in [`src/tests/python_tests.yaml`](https://"
+"github.com/pyodide/pyodide/blob/main/src/tests/python_tests.yaml) or via "
+"[patches](https://github.com/pyodide/pyodide/tree/main/cpython/patches)."
 msgstr ""
 
 #: ../../../usage/wasm-constraints.md:11
@@ -48,42 +48,42 @@ msgstr ""
 #: ../../../usage/wasm-constraints.md:16
 msgid ""
 "pydoc: Help messages for Python builtins are not available by default in "
-"order to reduce the initial download size. You need to call `pyodide."
-"loadPackage('pydoc_data')` or `micropip.install('pydoc_data')` to enable "
-"them."
+"order to reduce the initial download size. You need to call "
+"`pyodide.loadPackage('pydoc_data')` or `micropip.install('pydoc_data')` to "
+"enable them."
 msgstr ""
 
 #: ../../../usage/wasm-constraints.md:21
 msgid ""
 "webbrowser: The original webbrowser module is not available. Instead, "
-"Pyodide includes some method stubs based on browser APIs: `webbrowser."
-"open()`, `webbrowser.open_new()`, `webbrowser.open_new_tab()`."
+"Pyodide includes some method stubs based on browser APIs: "
+"`webbrowser.open()`, `webbrowser.open_new()`, `webbrowser.open_new_tab()`."
 msgstr ""
 
 #: ../../../usage/wasm-constraints.md:25
 msgid ""
 "zoneinfo: The zoneinfo package will only work if you install the timezone "
-"data using the tzdata package (i.e. by calling `pyodide."
-"loadPackage(\"tzdata\")`)"
+"data using the tzdata package (i.e. by calling "
+"`pyodide.loadPackage(\"tzdata\")` or `micropip.install(\"tzdata\")`)"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:28
+#: ../../../usage/wasm-constraints.md:29
 msgid ""
 "hashlib: Hash algorithms that are depending on OpenSSL are not available."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:30
+#: ../../../usage/wasm-constraints.md:31
 msgid ""
 "ssl: SSL module is replaced with a stub implementation that does not use "
 "OpenSSL. All the methods that depend on OpenSSL will not work as expected or "
 "will raise `NotImplementedError`."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:34
+#: ../../../usage/wasm-constraints.md:35
 msgid "Synchronous HTTP requests support"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:36
+#: ../../../usage/wasm-constraints.md:37
 msgid ""
 "Packages for `urllib3` and `requests` are included in pyodide. In browser, "
 "these function _roughly_ the same as on other operating systems with some "
@@ -91,7 +91,7 @@ msgid ""
 "least a polyfill for synchronous XMLHttpRequest, and WebWorker."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:41
+#: ../../../usage/wasm-constraints.md:42
 msgid ""
 "The first limitation is that streaming download of files only works in very "
 "specific circumstances, which are that pyodide has to be running in a web-"
@@ -101,7 +101,7 @@ msgid ""
 "call."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:48
+#: ../../../usage/wasm-constraints.md:49
 msgid ""
 "Secondly, all network calls are done via the browser. This means you are "
 "subject to the same limitations as any JavaScript network call. This means "
@@ -111,133 +111,133 @@ msgid ""
 "policies if the server doesn't serve them with the correct headers."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:55
+#: ../../../usage/wasm-constraints.md:56
 msgid "Removed modules"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:57
+#: ../../../usage/wasm-constraints.md:58
 msgid ""
 "The following modules are removed from the standard library to reduce "
 "download size and since they currently wouldn't work in the WebAssembly VM,"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:60
+#: ../../../usage/wasm-constraints.md:61
 msgid "curses"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:61
+#: ../../../usage/wasm-constraints.md:62
 msgid "dbm"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:62
+#: ../../../usage/wasm-constraints.md:63
 msgid "ensurepip"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:63
+#: ../../../usage/wasm-constraints.md:64
 msgid "fcntl"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:64
+#: ../../../usage/wasm-constraints.md:65
 msgid "grp"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:65
+#: ../../../usage/wasm-constraints.md:66
 msgid "idlelib"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:66
+#: ../../../usage/wasm-constraints.md:67
 msgid "lib2to3"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:67
+#: ../../../usage/wasm-constraints.md:68
 msgid "msvcrt"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:68
+#: ../../../usage/wasm-constraints.md:69
 msgid "pwd"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:69
+#: ../../../usage/wasm-constraints.md:70
 msgid "resource"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:70
+#: ../../../usage/wasm-constraints.md:71
 msgid "syslog"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:71
+#: ../../../usage/wasm-constraints.md:72
 msgid "termios"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:72
+#: ../../../usage/wasm-constraints.md:73
 msgid "tkinter"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:73
+#: ../../../usage/wasm-constraints.md:74
 msgid "turtle.py"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:74
+#: ../../../usage/wasm-constraints.md:75
 msgid "turtledemo"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:75
+#: ../../../usage/wasm-constraints.md:76
 msgid "venv"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:76
+#: ../../../usage/wasm-constraints.md:77
 msgid "winreg"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:77
+#: ../../../usage/wasm-constraints.md:78
 msgid "winsound"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:79
+#: ../../../usage/wasm-constraints.md:80
 msgid "Included but not working modules"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:81
+#: ../../../usage/wasm-constraints.md:82
 msgid ""
 "The following modules can be imported, but are not functional due to the "
 "limitations of the WebAssembly VM:"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:83
+#: ../../../usage/wasm-constraints.md:84
 msgid "multiprocessing"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:84
+#: ../../../usage/wasm-constraints.md:85
 msgid "threading"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:85
+#: ../../../usage/wasm-constraints.md:86
 msgid "sockets"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:87
+#: ../../../usage/wasm-constraints.md:88
 msgid "as well as any functionality that requires these."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:89
+#: ../../../usage/wasm-constraints.md:90
 msgid ""
 "The following are present but cannot be imported due to a dependency on the "
 "termios package which has been removed:"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:91
+#: ../../../usage/wasm-constraints.md:92
 msgid "pty"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:92
+#: ../../../usage/wasm-constraints.md:93
 msgid "tty"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:94
+#: ../../../usage/wasm-constraints.md:95
 msgid "Threading and multiprocessing"
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:96
+#: ../../../usage/wasm-constraints.md:97
 msgid ""
 "Because Pyodide does not support threading or multiprocessing, packages that "
 "use threading or multiprocessing will not work without a patch to disable "
@@ -245,7 +245,7 @@ msgid ""
 "supports creating new threads."
 msgstr ""
 
-#: ../../../usage/wasm-constraints.md:100
+#: ../../../usage/wasm-constraints.md:101
 msgid ""
 "def _can_start_thread() -> bool:\n"
 "    if sys.platform == \"emscripten\":\n"
