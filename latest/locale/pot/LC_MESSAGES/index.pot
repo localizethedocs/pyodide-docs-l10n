@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 12:10+0000\n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../../../index.rst:73 ../../../index.rst:78
+#: ../../../index.rst:74 ../../../index.rst:79
 msgid "Development"
 msgstr ""
 
-#: ../../../index.rst:92 ../../../index.rst:97
+#: ../../../index.rst:93 ../../../index.rst:98
 msgid "Project"
 msgstr ""
 
@@ -41,15 +41,15 @@ msgstr ""
 
 #: ../../../index.rst:10
 msgid ""
-"Pyodide is a port of CPython to WebAssembly/`Emscripten <https://emscripten."
-"org/>`_."
+"Pyodide is a port of CPython to WebAssembly/`Emscripten <https://"
+"emscripten.org/>`_."
 msgstr ""
 
 #: ../../../index.rst:12
 msgid ""
 "Pyodide makes it possible to install and run Python packages in the browser "
-"with `micropip <https://pyodide.org/en/stable/usage/api/micropip-api."
-"html>`_. Any pure Python package with a wheel available on PyPi is "
+"with `micropip <https://pyodide.org/en/stable/usage/api/micropip-"
+"api.html>`_. Any pure Python package with a wheel available on PyPi is "
 "supported. Many packages with C, C++, and Rust extensions have also been "
 "ported for use with Pyodide. These include many general-purpose packages "
 "such as regex, PyYAML, and cryptography, and scientific Python packages "
@@ -84,8 +84,8 @@ msgstr ""
 
 #: ../../../index.rst:37
 msgid ""
-"If you wish to use a hosted distribution of Pyodide: see the :ref:"
-"`quickstart` documentation."
+"If you wish to use a hosted distribution of Pyodide: see "
+"the :ref:`quickstart` documentation."
 msgstr ""
 
 #: ../../../index.rst:39
@@ -97,8 +97,8 @@ msgstr ""
 
 #: ../../../index.rst:41
 msgid ""
-"If you wish to use Pyodide with a bundler, see the documentation on :ref:"
-"`working-with-bundlers`."
+"If you wish to use Pyodide with a bundler, see the documentation "
+"on :ref:`working-with-bundlers`."
 msgstr ""
 
 #: ../../../index.rst:43
@@ -127,42 +127,42 @@ msgstr ""
 msgid "Using Pyodide"
 msgstr ""
 
-#: ../../../index.rst:75
+#: ../../../index.rst:76
 msgid ""
 "The Development section helps Pyodide contributors to find information about "
 "the development process including making packages to support third party "
 "libraries."
 msgstr ""
 
-#: ../../../index.rst:94
+#: ../../../index.rst:95
 msgid ""
 "The Project section gives additional information about the project's "
 "organization and latest releases."
 msgstr ""
 
-#: ../../../index.rst:110
+#: ../../../index.rst:111
 msgid "Communication"
 msgstr ""
 
-#: ../../../index.rst:112
+#: ../../../index.rst:113
 msgid "Blog: `blog.pyodide.org <https://blog.pyodide.org/>`_"
 msgstr ""
 
-#: ../../../index.rst:113
+#: ../../../index.rst:114
 msgid ""
 "Mailing list: `mail.python.org/mailman3/lists/pyodide.python.org/ <https://"
 "mail.python.org/mailman3/lists/pyodide.python.org/>`_"
 msgstr ""
 
-#: ../../../index.rst:114
+#: ../../../index.rst:115
 msgid "Discord: `discord.gg/cRxMCG5kJQ <https://discord.gg/cRxMCG5kJQ>`_"
 msgstr ""
 
-#: ../../../index.rst:115
+#: ../../../index.rst:116
 msgid "Twitter: `twitter.com/pyodide <https://twitter.com/pyodide>`_"
 msgstr ""
 
-#: ../../../index.rst:116
+#: ../../../index.rst:117
 msgid ""
 "Stack Overflow: `stackoverflow.com/questions/tagged/pyodide <https://"
 "stackoverflow.com/questions/tagged/pyodide>`_"

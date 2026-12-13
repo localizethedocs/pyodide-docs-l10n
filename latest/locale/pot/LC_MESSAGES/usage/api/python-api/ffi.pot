@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-28 17:51+0000\n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi:1:<autosummary>:1
-msgid ":py:obj:`ConversionError <pyodide.ffi.ConversionError>`\\"
+msgid ":py:obj:`ConversionError <pyodide.ffi.ConversionError>`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -59,8 +59,8 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.JsArray:1
 #: pyodide.ffi:1:<autosummary>:1
 msgid ""
-"A JsProxy of an :js:class:`Array`, :js:class:`NodeList`, or :js:class:"
-"`TypedArray`"
+"A JsProxy of an :js:class:`Array`, :js:class:`NodeList`, "
+"or :js:class:`TypedArray`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -95,7 +95,7 @@ msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi:1:<autosummary>:1
-msgid ":py:obj:`JsBigInt <pyodide.ffi.JsBigInt>`\\"
+msgid ":py:obj:`JsBigInt <pyodide.ffi.JsBigInt>`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -152,8 +152,8 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsFetchResponse:1 pyodide.ffi:1:<autosummary>:1
 msgid ""
-"A :py:class:`JsFetchResponse` object represents a :js:data:`Response` to a :"
-"js:func:`fetch` request."
+"A :py:class:`JsFetchResponse` object represents a :js:data:`Response` to "
+"a :js:func:`fetch` request."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -275,8 +275,8 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.ToJsConverter:1 pyodide.ffi:1:<autosummary>:1
 msgid ""
-"Protocol for the ``default_converter`` and ``eager_converter`` arguments of :"
-"py:func:`to_js`."
+"Protocol for the ``default_converter`` and ``eager_converter`` arguments "
+"of :py:func:`to_js`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi:1
@@ -287,8 +287,8 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi:1:<autosummary>:1
 msgid ""
-":py:obj:`create_once_callable <pyodide.ffi.create_once_callable>`\\ "
-"\\(obj\\, \\/\\)"
+":py:obj:`create_once_callable <pyodide.ffi.create_once_callable>`\\ \\"
+"(obj\\, \\/\\)"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -300,8 +300,8 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi:1:<autosummary>:1
 msgid ""
-":py:obj:`create_proxy <pyodide.ffi.create_proxy>`\\ \\(obj\\, \\/\\, "
-"\\*\\[\\, capture\\_this\\, ...\\]\\)"
+":py:obj:`create_proxy <pyodide.ffi.create_proxy>`\\ \\(obj\\, \\/\\, \\*\\"
+"[\\, capture\\_this\\, ...\\]\\)"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -358,16 +358,16 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi:1:<autosummary>:1
 msgid ""
-":py:obj:`unregister_js_module <pyodide.ffi.unregister_js_module>`\\ "
-"\\(name\\)"
+":py:obj:`unregister_js_module <pyodide.ffi.unregister_js_module>`\\ \\"
+"(name\\)"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi:1:<autosummary>:1
 msgid ""
 "Unregisters a JavaScript module with given name that has been previously "
-"registered with :js:func:`pyodide.registerJsModule` or :py:func:`pyodide.ffi."
-"register_js_module`."
+"registered with :js:func:`pyodide.registerJsModule` "
+"or :py:func:`pyodide.ffi.register_js_module`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi:1
@@ -376,7 +376,7 @@ msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.ConversionError:1:<autosummary>:1
-msgid ":py:obj:`jsnull <pyodide.ffi.jsnull>`\\"
+msgid ":py:obj:`jsnull <pyodide.ffi.jsnull>`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -392,9 +392,9 @@ msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.JsArray:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsIterable`\\ [:py:obj:`~_pyodide._core_docs."
-"T`], :py:class:`~typing.Generic`\\ [:py:obj:`~_pyodide._core_docs.T`], :py:"
-"class:`~collections.abc.MutableSequence`\\ [:py:obj:`~_pyodide._core_docs.T`]"
+"Bases: :py:class:`~pyodide.ffi.JsIterable`\\ \\"
+"[``T``], :py:class:`~typing.Generic`\\ \\"
+"[``T``], :py:class:`~collections.abc.MutableSequence`\\ \\[``T``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -403,36 +403,30 @@ msgid "Append object to the end of the list."
 msgstr ""
 
 #: ../../../usage/api/python-api/ffi.md:0
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:0 pyodide.ffi.JsProxy.as_object_map:0
-#: pyodide.ffi.JsProxy.to_py:0
 msgid "Parameters"
 msgstr ""
 
 #: ../../../usage/api/python-api/ffi.md:0
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:0 pyodide.ffi.JsProxy.as_object_map:0
-#: pyodide.ffi.JsProxy.as_py_json:0 pyodide.ffi.JsProxy.object_entries:0
-#: pyodide.ffi.JsProxy.object_keys:0 pyodide.ffi.JsProxy.object_values:0
-#: pyodide.ffi.JsProxy.to_py:0
 msgid "Return type"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: _pyodide._importhook.JsFinder.register_js_module:13
 #: _pyodide._importhook.JsFinder.unregister_js_module:12
-#: pyodide.ffi.JsArray.append:5 pyodide.ffi.JsArray.extend:5
-#: pyodide.ffi.JsArray.insert:11 pyodide.ffi.JsArray.remove:7
-#: pyodide.ffi.JsArray.reverse:4 pyodide.ffi.JsBuffer.assign:5
-#: pyodide.ffi.JsBuffer.assign_to:5 pyodide.ffi.JsBuffer.from_file:30
-#: pyodide.ffi.JsBuffer.to_file:28 pyodide.ffi.JsDoubleProxy.destroy:4
-#: pyodide.ffi.JsGenerator.close:12 pyodide.ffi.JsMutableMap.clear:4
-#: pyodide.ffi.JsMutableMap.update:9 pyodide.ffi.destroy_proxies:10
+#: pyodide.ffi.JsArray.append:6 pyodide.ffi.JsArray.extend:6
+#: pyodide.ffi.JsArray.insert:12 pyodide.ffi.JsArray.remove:8
+#: pyodide.ffi.JsArray.reverse:3 pyodide.ffi.JsBuffer.assign:6
+#: pyodide.ffi.JsBuffer.assign_to:6 pyodide.ffi.JsBuffer.from_file:31
+#: pyodide.ffi.JsBuffer.to_file:29 pyodide.ffi.JsDoubleProxy.destroy:3
+#: pyodide.ffi.JsGenerator.close:11 pyodide.ffi.JsMutableMap.clear:3
+#: pyodide.ffi.JsMutableMap.update:31 pyodide.ffi.destroy_proxies:11
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring
-#: pyodide.ffi.wrappers.add_event_listener:11
-#: pyodide.ffi.wrappers.clear_interval:7 pyodide.ffi.wrappers.clear_timeout:7
-#: pyodide.ffi.wrappers.remove_event_listener:11
-msgid ":sphinx_autodoc_typehints_type:`\\:py\\:obj\\:\\`None\\``"
+#: pyodide.ffi.wrappers.add_event_listener:12
+#: pyodide.ffi.wrappers.clear_interval:8 pyodide.ffi.wrappers.clear_timeout:8
+#: pyodide.ffi.wrappers.remove_event_listener:12
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_constant\\:"
+"\\`None\\``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -441,7 +435,7 @@ msgid "Return the number of times x appears in the list."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.count:5 pyodide.ffi.JsArray.index:11
+#: pyodide.ffi.JsArray.count:6 pyodide.ffi.JsArray.index:12
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`int\\``"
 msgstr ""
 
@@ -484,8 +478,8 @@ msgid "Raises :py:exc:`IndexError` if list is empty or index is out of range."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.pop:7 pyodide.ffi.JsDoubleProxy.unwrap:5
-#: pyodide.ffi.JsProxy.bind_class:17 pyodide.ffi.run_sync:15
+#: pyodide.ffi.JsArray.pop:8 pyodide.ffi.JsDoubleProxy.unwrap:4
+#: pyodide.ffi.JsProxy.bind_class:18 pyodide.ffi.run_sync:11
 msgid ":sphinx_autodoc_typehints_type:`\\`\\`T\\`\\``"
 msgstr ""
 
@@ -533,30 +527,30 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:16
+#: pyodide.ffi.JsArray.to_py:79
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`list\\`\\\\ \\\\\\[\\:"
-"py\\:data\\:\\`\\~typing.Any\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`list\\`\\\\ \\\\\\"
+"[\\:py\\:data\\:\\`\\~typing.Any\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:19 pyodide.ffi.JsProxy.as_object_map:23
-#: pyodide.ffi.JsProxy.as_py_json:12 pyodide.ffi.JsProxy.object_entries:6
-#: pyodide.ffi.JsProxy.object_keys:6 pyodide.ffi.JsProxy.object_values:6
-#: pyodide.ffi.JsProxy.to_py:19 pyodide.ffi.create_once_callable:8
-#: pyodide.ffi.to_js:54
+#: pyodide.ffi.JsArray.to_py:18 pyodide.ffi.JsProxy.as_object_map:22
+#: pyodide.ffi.JsProxy.as_py_json:10 pyodide.ffi.JsProxy.object_entries:4
+#: pyodide.ffi.JsProxy.object_keys:4 pyodide.ffi.JsProxy.object_values:4
+#: pyodide.ffi.JsProxy.to_py:18 pyodide.ffi.create_once_callable:8
+#: pyodide.ffi.to_js:53
 msgid "Examples"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:20 pyodide.ffi.JsProxy.to_py:20
+#: pyodide.ffi.JsArray.to_py:19 pyodide.ffi.JsProxy.to_py:19
 msgid ""
 "Here are a couple examples of converter functions. In addition to the normal "
 "conversions, convert :js:class:`Date` to :py:class:`~datetime.datetime`:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:23 pyodide.ffi.JsProxy.to_py:23
+#: pyodide.ffi.JsArray.to_py:22 pyodide.ffi.JsProxy.to_py:22
 msgid ""
 "from datetime import datetime\n"
 "def default_converter(value, _ignored1, _ignored2):\n"
@@ -566,21 +560,21 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:31 pyodide.ffi.JsProxy.to_py:31
+#: pyodide.ffi.JsArray.to_py:30 pyodide.ffi.JsProxy.to_py:30
 msgid ""
 "Don't create any JsProxies, require a complete conversion or raise an error:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:33 pyodide.ffi.JsProxy.to_py:33
-#: pyodide.ffi.to_js:100
+#: pyodide.ffi.JsArray.to_py:32 pyodide.ffi.JsProxy.to_py:32
+#: pyodide.ffi.to_js:99
 msgid ""
 "def default_converter(_value, _ignored1, _ignored2):\n"
 "    raise Exception(\"Failed to completely convert object\")"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:38 pyodide.ffi.JsProxy.to_py:38
+#: pyodide.ffi.JsArray.to_py:37 pyodide.ffi.JsProxy.to_py:37
 msgid ""
 "The second and third arguments are only needed for converting containers. "
 "The second argument is a conversion function which is used to convert the "
@@ -590,7 +584,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:45 pyodide.ffi.JsProxy.to_py:45
+#: pyodide.ffi.JsArray.to_py:44 pyodide.ffi.JsProxy.to_py:44
 msgid ""
 "class Pair {\n"
 "    constructor(first, second){\n"
@@ -601,14 +595,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:54 pyodide.ffi.JsProxy.to_py:54
+#: pyodide.ffi.JsArray.to_py:53 pyodide.ffi.JsProxy.to_py:53
 msgid ""
-"We can use the following ``default_converter`` to convert ``Pair`` to :py:"
-"class:`list`:"
+"We can use the following ``default_converter`` to convert ``Pair`` "
+"to :py:class:`list`:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:56 pyodide.ffi.JsProxy.to_py:56
+#: pyodide.ffi.JsArray.to_py:55 pyodide.ffi.JsProxy.to_py:55
 msgid ""
 "def default_converter(value, convert, cache):\n"
 "    if value.constructor.name != \"Pair\":\n"
@@ -621,8 +615,8 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:67 pyodide.ffi.JsProxy.to_py:67
-#: pyodide.ffi.to_js:134
+#: pyodide.ffi.JsArray.to_py:66 pyodide.ffi.JsProxy.to_py:66
+#: pyodide.ffi.to_js:133
 msgid ""
 "Note that we have to cache the conversion of ``value`` before converting "
 "``value.first`` and ``value.second``. To see why, consider a self "
@@ -630,14 +624,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:71 pyodide.ffi.JsProxy.to_py:71
+#: pyodide.ffi.JsArray.to_py:70 pyodide.ffi.JsProxy.to_py:70
 msgid ""
 "let p = new Pair(0, 0);\n"
 "p.first = p;"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:76 pyodide.ffi.JsProxy.to_py:76
+#: pyodide.ffi.JsArray.to_py:75 pyodide.ffi.JsProxy.to_py:75
 msgid ""
 "Without ``cache(value, result);``, converting ``p`` would lead to an "
 "infinite recurse. With it, we can successfully convert ``p`` to a list such "
@@ -647,21 +641,21 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsAsyncGenerator:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsAsyncIterable`\\ [:py:obj:`~_pyodide."
-"_core_docs.T_co`], :py:class:`~typing.Generic`\\ [:py:obj:`~_pyodide."
-"_core_docs.T_co`, :py:obj:`~_pyodide._core_docs.T_contra`, :py:obj:"
-"`~_pyodide._core_docs.V_co`]"
+"Bases: :py:class:`~pyodide.ffi.JsAsyncIterable`\\ \\"
+"[``T_co``], :py:class:`~typing.Generic`\\ \\[``T_co``, ``T_contra``, "
+"``V_co``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsAsyncGenerator:3
 msgid ""
-"A JavaScript object is treated as an async generator if it's :js:data:"
-"`Symbol.toStringTag` is ``\"AsyncGenerator\"``. Most likely this will be "
-"because it is a true async generator produced by the JavaScript runtime, but "
-"it may be a custom object trying hard to pretend to be an async generator. "
-"It should have :js:meth:`~AsyncGenerator.next`, :js:meth:`~AsyncGenerator."
-"return`, and :js:meth:`~AsyncGenerator.throw` methods."
+"A JavaScript object is treated as an async generator if "
+"it's :js:data:`Symbol.toStringTag` is ``\"AsyncGenerator\"``. Most likely "
+"this will be because it is a true async generator produced by the JavaScript "
+"runtime, but it may be a custom object trying hard to pretend to be an async "
+"generator. It should "
+"have :js:meth:`~AsyncGenerator.next`, :js:meth:`~AsyncGenerator.return`, "
+"and :js:meth:`~AsyncGenerator.throw` methods."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -676,17 +670,18 @@ msgstr ""
 msgid ""
 "If the generator function then exits gracefully, is already closed, or "
 "raises :py:exc:`GeneratorExit` (by not catching the exception), ``aclose()`` "
-"returns to its caller. If the generator yields a value, a :py:exc:"
-"`RuntimeError` is raised. If the generator raises any other exception, it is "
-"propagated to the caller. ``aclose()`` does nothing if the generator has "
-"already exited due to an exception or normal exit."
+"returns to its caller. If the generator yields a value, "
+"a :py:exc:`RuntimeError` is raised. If the generator raises any other "
+"exception, it is propagated to the caller. ``aclose()`` does nothing if the "
+"generator has already exited due to an exception or normal exit."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsAsyncGenerator.aclose:12
+#: pyodide.ffi.JsAsyncGenerator.aclose:11
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~collections.abc."
-"Awaitable\\`\\\\ \\\\\\[\\:py\\:obj\\:\\`None\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Awaitable\\`\\\\ \\\\\\"
+"[\\:sphinx\\_autodoc\\_typehints\\_constant\\:\\`None\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -717,10 +712,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsAsyncGenerator.asend:18
+#: pyodide.ffi.JsAsyncGenerator.asend:19
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~collections.abc."
-"Awaitable\\`\\\\ \\\\\\[\\`\\`T\\_co\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.Awaitable\\`\\\\ \\\\\\[\\`\\`T\\_co\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -742,8 +737,8 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsAsyncGenerator.athrow:14 pyodide.ffi.JsGenerator.send:13
-#: pyodide.ffi.JsGenerator.throw:22
+#: pyodide.ffi.JsAsyncGenerator.athrow:15 pyodide.ffi.JsGenerator.send:14
+#: pyodide.ffi.JsGenerator.throw:23
 msgid ":sphinx_autodoc_typehints_type:`\\`\\`T\\_co\\`\\``"
 msgstr ""
 
@@ -751,23 +746,23 @@ msgstr ""
 #: pyodide.ffi.JsAsyncIterable:1 pyodide.ffi.JsAsyncIterator:1
 #: pyodide.ffi.JsIterable:1 pyodide.ffi.JsIterator:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsProxy`, :py:class:`~typing.Generic`\\ [:py:"
-"obj:`~_pyodide._core_docs.T_co`]"
+"Bases: :py:class:`~pyodide.ffi.JsProxy`, :py:class:`~typing.Generic`\\ \\"
+"[``T_co``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsAsyncIterable:3
 msgid ""
-"A JavaScript object is async iterable if it has a :js:data:`Symbol."
-"asyncIterator` method."
+"A JavaScript object is async iterable if it has "
+"a :js:data:`Symbol.asyncIterator` method."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsAsyncIterator:3
 msgid ""
-"An object is a :py:class:`JsAsyncIterator` if it has a :js:meth:"
-"`~AsyncIterator.next` method and either has a :js:data:`Symbol."
-"asyncIterator` or has no :js:data:`Symbol.iterator`"
+"An object is a :py:class:`JsAsyncIterator` if it has "
+"a :js:meth:`~AsyncIterator.next` method and either has "
+"a :js:data:`Symbol.asyncIterator` or has no :js:data:`Symbol.iterator`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -857,7 +852,7 @@ msgid "Copies the data once."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsBuffer.to_bytes:6
+#: pyodide.ffi.JsBuffer.to_bytes:5
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`bytes\\``"
 msgstr ""
 
@@ -886,12 +881,12 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsBuffer.to_memoryview:3
 msgid ""
-"Copies the data once. This currently has the same effect as :py:meth:"
-"`~JsArray.to_py`."
+"Copies the data once. This currently has the same effect "
+"as :py:meth:`~JsArray.to_py`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsBuffer.to_memoryview:7
+#: pyodide.ffi.JsBuffer.to_memoryview:6
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`memoryview\\``"
 msgstr ""
 
@@ -915,15 +910,15 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsBuffer.to_string:12
+#: pyodide.ffi.JsBuffer.to_string:13
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`str\\``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsCallable:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsProxy`, :py:class:`~typing.Generic`\\ [:py:"
-"obj:`~_pyodide._core_docs.P`, :py:obj:`~_pyodide._core_docs.T`]"
+"Bases: :py:class:`~pyodide.ffi.JsProxy`, :py:class:`~typing.Generic`\\ \\"
+"[:sphinx_autodoc_typehints_alias:`e3aa59b9d35f5836`, ``T``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -936,19 +931,20 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsCallableDoubleProxy:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsDoubleProxy`\\ [:py:class:`~collections.abc."
-"Callable`\\ [[:py:obj:`~_pyodide._core_docs.P`], :py:obj:`~_pyodide."
-"_core_docs.T`]], :py:class:`~pyodide.ffi.JsCallable`\\ [:py:obj:`~_pyodide."
-"_core_docs.P`, :py:obj:`~_pyodide._core_docs.T`], :py:class:`~typing."
-"Generic`\\ [:py:obj:`~_pyodide._core_docs.P`, :py:obj:`~_pyodide._core_docs."
-"T`]"
+"Bases: :py:class:`~pyodide.ffi.JsDoubleProxy`\\ \\"
+"[:py:class:`~collections.abc.Callable`\\ \\"
+"[:sphinx_autodoc_typehints_alias:`e3aa59b9d35f5836`, "
+"``T``]], :py:class:`~pyodide.ffi.JsCallable`\\ \\"
+"[:sphinx_autodoc_typehints_alias:`e3aa59b9d35f5836`, "
+"``T``], :py:class:`~typing.Generic`\\ \\"
+"[:sphinx_autodoc_typehints_alias:`e3aa59b9d35f5836`, ``T``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsDoubleProxy:1 pyodide.ffi.JsPromise:1 pyodide.ffi.JsWeakRef:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsProxy`, :py:class:`~typing.Generic`\\ [:py:"
-"obj:`~_pyodide._core_docs.T`]"
+"Bases: :py:class:`~pyodide.ffi.JsProxy`, :py:class:`~typing.Generic`\\ \\"
+"[``T``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -987,10 +983,10 @@ msgid "Construct a new instance of the JavaScript object"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsException.new:5
+#: pyodide.ffi.JsException.new:6
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsException\\``"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsException\\``"
 msgstr ""
 
 #: ../../../docstring of pyodide.ffi.JsException.stack:1
@@ -1000,20 +996,21 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsGenerator:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsIterable`\\ [:py:obj:`~_pyodide._core_docs."
-"T_co`], :py:class:`~typing.Generic`\\ [:py:obj:`~_pyodide._core_docs.T_co`, :"
-"py:obj:`~_pyodide._core_docs.T_contra`, :py:obj:`~_pyodide._core_docs.V_co`]"
+"Bases: :py:class:`~pyodide.ffi.JsIterable`\\ \\"
+"[``T_co``], :py:class:`~typing.Generic`\\ \\[``T_co``, ``T_contra``, "
+"``V_co``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsGenerator:3
 msgid ""
-"A JavaScript object is treated as a generator if its :js:data:`Symbol."
-"toStringTag` is ``\"Generator\"``. Most likely this will be because it is a "
-"true :js:class:`Generator` produced by the JavaScript runtime, but it may be "
-"a custom object trying hard to pretend to be a generator. It should have :js:"
-"meth:`~Generator.next`, :js:meth:`~Generator.return` and :js:meth:"
-"`~Generator.throw` methods."
+"A JavaScript object is treated as a generator if "
+"its :js:data:`Symbol.toStringTag` is ``\"Generator\"``. Most likely this "
+"will be because it is a true :js:class:`Generator` produced by the "
+"JavaScript runtime, but it may be a custom object trying hard to pretend to "
+"be a generator. It should "
+"have :js:meth:`~Generator.next`, :js:meth:`~Generator.return` "
+"and :js:meth:`~Generator.throw` methods."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1021,10 +1018,10 @@ msgstr ""
 msgid ""
 "If the generator function then exits gracefully, is already closed, or "
 "raises :py:exc:`GeneratorExit` (by not catching the exception), ``close()`` "
-"returns to its caller. If the generator yields a value, a :py:exc:"
-"`RuntimeError` is raised. If the generator raises any other exception, it is "
-"propagated to the caller. ``close()`` does nothing if the generator has "
-"already exited due to an exception or normal exit."
+"returns to its caller. If the generator yields a value, "
+"a :py:exc:`RuntimeError` is raised. If the generator raises any other "
+"exception, it is propagated to the caller. ``close()`` does nothing if the "
+"generator has already exited due to an exception or normal exit."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1055,10 +1052,10 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsGenerator.throw:4
 msgid ""
-"If the generator exits without yielding another value, a :py:exc:"
-"`StopIteration` exception is raised. If the generator function does not "
-"catch the passed-in exception, or raises a different exception, then that "
-"exception propagates to the caller."
+"If the generator exits without yielding another value, "
+"a :py:exc:`StopIteration` exception is raised. If the generator function "
+"does not catch the passed-in exception, or raises a different exception, "
+"then that exception propagates to the caller."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1089,17 +1086,16 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsIterator:3
 msgid ""
-"An object is a :py:class:`JsAsyncIterator` if it has a :js:meth:`~Iterator."
-"next` method and either has a :js:data:`Symbol.iterator` or has no :js:data:"
-"`Symbol.asyncIterator`."
+"An object is a :py:class:`JsAsyncIterator` if it has "
+"a :js:meth:`~Iterator.next` method and either has "
+"a :js:data:`Symbol.iterator` or has no :js:data:`Symbol.asyncIterator`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.JsMap:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsIterable`\\ [:py:obj:`~_pyodide._core_docs."
-"KT`], :py:class:`~typing.Generic`\\ [:py:obj:`~_pyodide._core_docs.KT`, :py:"
-"obj:`~_pyodide._core_docs.VT_co`], :py:class:`~collections.abc.Mapping`\\ [:"
-"py:obj:`~_pyodide._core_docs.KT`, :py:obj:`~_pyodide._core_docs.VT_co`]"
+"Bases: :py:class:`~pyodide.ffi.JsIterable`\\ \\"
+"[``KT``], :py:class:`~typing.Generic`\\ \\[``KT``, "
+"``VT_co``], :py:class:`~collections.abc.Mapping`\\ \\[``KT``, ``VT_co``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.JsMap:3
@@ -1116,7 +1112,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMap.get:7
+#: pyodide.ffi.JsMap.get:8
 msgid ":sphinx_autodoc_typehints_type:`\\`\\`VT\\_co\\`\\``"
 msgstr ""
 
@@ -1126,10 +1122,11 @@ msgid "Return a :py:class:`~collections.abc.ItemsView` for the map."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMap.items:4
+#: pyodide.ffi.JsMap.items:3
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~collections.abc."
-"ItemsView\\`\\\\ \\\\\\[\\`\\`KT\\`\\`\\, \\`\\`VT\\_co\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.ItemsView\\`\\\\ \\\\\\[\\`\\`KT\\`\\`\\, "
+"\\`\\`VT\\_co\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1138,10 +1135,10 @@ msgid "Return a :py:class:`~collections.abc.KeysView` for the map."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMap.keys:4
+#: pyodide.ffi.JsMap.keys:3
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~collections.abc."
-"KeysView\\`\\\\ \\\\\\[\\`\\`KT\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.KeysView\\`\\\\ \\\\\\[\\`\\`KT\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1150,20 +1147,18 @@ msgid "Return a :py:class:`~collections.abc.ValuesView` for the map."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMap.values:4
+#: pyodide.ffi.JsMap.values:3
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~collections.abc."
-"ValuesView\\`\\\\ \\\\\\[\\`\\`VT\\_co\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~collections.abc.ValuesView\\`\\\\ \\\\\\[\\`\\`VT\\_co\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsMutableMap:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsMap`\\ [:py:obj:`~_pyodide._core_docs.KT`, :"
-"py:obj:`~_pyodide._core_docs.VT`], :py:class:`~typing.Generic`\\ [:py:obj:"
-"`~_pyodide._core_docs.KT`, :py:obj:`~_pyodide._core_docs.VT`], :py:class:"
-"`~collections.abc.MutableMapping`\\ [:py:obj:`~_pyodide._core_docs.KT`, :py:"
-"obj:`~_pyodide._core_docs.VT`]"
+"Bases: :py:class:`~pyodide.ffi.JsMap`\\ \\[``KT``, "
+"``VT``], :py:class:`~typing.Generic`\\ \\[``KT``, "
+"``VT``], :py:class:`~collections.abc.MutableMapping`\\ \\[``KT``, ``VT``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1195,7 +1190,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.pop:8 pyodide.ffi.JsMutableMap.setdefault:8
+#: pyodide.ffi.JsMutableMap.pop:9 pyodide.ffi.JsMutableMap.setdefault:9
 msgid ":sphinx_autodoc_typehints_type:`\\`\\`VT\\`\\``"
 msgstr ""
 
@@ -1207,10 +1202,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.popitem:5
+#: pyodide.ffi.JsMutableMap.popitem:4
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`tuple\\`\\\\ \\\\"
-"\\[\\`\\`KT\\`\\`\\, \\`\\`VT\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`tuple\\`\\\\ \\\\\\"
+"[\\`\\`KT\\`\\`\\, \\`\\`VT\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1231,45 +1226,45 @@ msgid "Either a mapping or an iterable of pairs. This can be left out."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:6
+#: pyodide.ffi.JsMutableMap.update:5
 msgid ""
 "Extra key-values pairs to insert into the map. Only usable for inserting "
 "extra strings."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:11
+#: pyodide.ffi.JsMutableMap.update:9
 msgid ""
 "If ``other`` is present and is a :py:class:`~collections.abc.Mapping` or has "
 "a ``keys`` method, does"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:14
+#: pyodide.ffi.JsMutableMap.update:12
 msgid ""
 "for k in other:\n"
 "    self[k] = other[k]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:19
+#: pyodide.ffi.JsMutableMap.update:17
 msgid "If ``other`` is present and lacks a ``keys`` method, does"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:21
+#: pyodide.ffi.JsMutableMap.update:19
 msgid ""
 "for (k, v) in other:\n"
 "    self[k] = v"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:26
+#: pyodide.ffi.JsMutableMap.update:24
 msgid "In all cases this is followed by:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsMutableMap.update:28
+#: pyodide.ffi.JsMutableMap.update:26
 msgid ""
 "for (k, v) in kwargs.items():\n"
 "    self[k] = v"
@@ -1283,9 +1278,10 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsOnceCallable:1
 msgid ""
-"Bases: :py:class:`~pyodide.ffi.JsCallable`\\ [:py:obj:`~_pyodide._core_docs."
-"P`, :py:obj:`~_pyodide._core_docs.T`], :py:class:`~typing.Generic`\\ [:py:"
-"obj:`~_pyodide._core_docs.P`, :py:obj:`~_pyodide._core_docs.T`]"
+"Bases: :py:class:`~pyodide.ffi.JsCallable`\\ \\"
+"[:sphinx_autodoc_typehints_alias:`e3aa59b9d35f5836`, "
+"``T``], :py:class:`~typing.Generic`\\ \\"
+"[:sphinx_autodoc_typehints_alias:`e3aa59b9d35f5836`, ``T``]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1317,10 +1313,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsPromise.catch:9 pyodide.ffi.JsPromise.then:10
+#: pyodide.ffi.JsPromise.catch:10 pyodide.ffi.JsPromise.then:11
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsPromise\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsPromise\\`\\\\ \\\\\\[\\`\\`S\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1339,10 +1335,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsPromise.finally_:10
+#: pyodide.ffi.JsPromise.finally_:11
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsPromise\\`\\\\ \\\\\\[\\`\\`T\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsPromise\\`\\\\ \\\\\\[\\`\\`T\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1368,8 +1364,8 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsProxy.as_object_map:3
 msgid ""
-"The methods :py:func:`~operator.__getitem__`, :py:func:`~operator."
-"__setitem__`, :py:func:`~operator.__contains__`, :py:meth:`~object.__len__`, "
+"The "
+"methods :py:func:`~operator.__getitem__`, :py:func:`~operator.__setitem__`, :py:func:`~operator.__contains__`, :py:meth:`~object.__len__`, "
 "etc will perform lookups via ``object[key]`` or similar."
 msgstr ""
 
@@ -1395,31 +1391,31 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:20
+#: pyodide.ffi.JsProxy.as_object_map:50
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsMutableMap\\`\\\\ \\\\\\[\\:py\\:class\\:\\`str\\`\\, \\:py\\:data\\:"
-"\\`\\~typing.Any\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsMutableMap\\`\\\\ \\\\\\[\\:py\\:class\\:\\`str\\`\\, "
+"\\:py\\:data\\:\\`\\~typing.Any\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:27
+#: pyodide.ffi.JsProxy.as_object_map:26
 msgid "Normally you have to access the properties of ``o`` as attributes:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:35
+#: pyodide.ffi.JsProxy.as_object_map:34
 msgid "``as_object_map`` allows us to access the property with ``getitem``:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:40
+#: pyodide.ffi.JsProxy.as_object_map:39
 msgid ""
 "The inner object is not subscriptable because ``hereditary`` is ``False``:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:46
+#: pyodide.ffi.JsProxy.as_object_map:45
 msgid ""
 "When ``hereditary`` is ``True``, the inner object is also subscriptable:"
 msgstr ""
@@ -1444,32 +1440,32 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_py_json:9
+#: pyodide.ffi.JsProxy.as_py_json:19
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:data\\:\\`\\~typing.Union\\`\\\\ \\\\"
-"\\[\\:py\\:class\\:\\`\\~pyodide.ffi.JsMutableMap\\`\\\\ \\\\\\[\\:py\\:"
-"class\\:\\`str\\`\\, \\:py\\:data\\:\\`\\~typing.Any\\`\\]\\, \\:py\\:"
-"class\\:\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\\\[\\:py\\:data\\:\\`\\~typing."
-"Any\\`\\]\\]`"
+"You can use the following converter as the `default` argument "
+"to :py:func:`json.dumps` to serialize a JavaScript object with"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_py_json:21
-msgid ""
-"You can use the following converter as the `default` argument to :py:func:"
-"`json.dumps` to serialize a JavaScript object with"
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_py_json:31
+#: pyodide.ffi.JsProxy.as_py_json:29
 msgid "For example:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_py_json:39
+#: pyodide.ffi.JsProxy.as_py_json:37
 msgid ""
 "If you load the resulting json back into Python, the result is the same as "
 "calling :py:meth:`JsProxy.to_py()`:"
+msgstr ""
+
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
+#: pyodide.ffi.JsProxy.as_py_json:43
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsMutableMap\\`\\\\ \\\\\\[\\:py\\:class\\:\\`str\\`\\, "
+"\\:py\\:data\\:\\`\\~typing.Any\\`\\] \\| \\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\\\[\\:py\\:data\\:"
+"\\`\\~typing.Any\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1487,13 +1483,13 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsProxy.bind_class:6
 msgid ""
-"At runtime, ``proxy.bind_class(A)`` is equivalent to ``proxy."
-"bind_class(type[A])``, it only needs to be a separate method to help mypy."
+"At runtime, ``proxy.bind_class(A)`` is equivalent to "
+"``proxy.bind_class(type[A])``, it only needs to be a separate method to help "
+"mypy."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.JsProxy.bind_class:10 pyodide.ffi.JsProxy.bind_sig:3
-#: pyodide.ffi.run_sync:8
 msgid "Experimental"
 msgstr ""
 
@@ -1503,9 +1499,10 @@ msgid "This feature is not yet stable, nor really documented."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.bind_sig:10 pyodide.ffi.JsProxy.to_py:16
-#: pyodide.ffi.to_js:51
-msgid ":sphinx_autodoc_typehints_type:`\\:py\\:data\\:\\`\\~typing.Any\\``"
+#: pyodide.ffi.JsProxy.bind_sig:11 pyodide.ffi.JsProxy.to_py:79
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_alias\\:"
+"\\`4d2fde4916616760\\``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1523,7 +1520,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.new:7
+#: pyodide.ffi.JsProxy.new:8
 msgid ""
 ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi.JsProxy\\``"
 msgstr ""
@@ -1534,11 +1531,12 @@ msgid "The JavaScript API ``Object.entries(object)``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.object_entries:3
+#: pyodide.ffi.JsProxy.object_entries:11
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsArray\\`\\\\ \\\\\\[\\:py\\:class\\:\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\"
-"\\[\\:py\\:data\\:\\`\\~typing.Any\\`\\]\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\\\[\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\\\[\\:py\\:data\\:\\`\\~typing.Any\\`\\]"
+"\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1547,10 +1545,10 @@ msgid "The JavaScript API ``Object.keys(object)``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.object_keys:3
+#: pyodide.ffi.JsProxy.object_keys:11
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsArray\\`\\\\ \\\\\\[\\:py\\:class\\:\\`str\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\\\[\\:py\\:class\\:\\`str\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1559,10 +1557,11 @@ msgid "The JavaScript API ``Object.values(object)``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.object_values:3
+#: pyodide.ffi.JsProxy.object_values:11
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsArray\\`\\\\ \\\\\\[\\:py\\:data\\:\\`\\~typing.Any\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsArray\\`\\\\ \\\\\\[\\:py\\:data\\:"
+"\\`\\~typing.Any\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1591,10 +1590,11 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.to_weakref:15
+#: pyodide.ffi.JsProxy.to_weakref:14
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsWeakRef\\`\\\\ \\\\\\[\\:py\\:class\\:\\`\\~typing.Self\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsWeakRef\\`\\\\ \\\\\\[\\:py\\:data\\:"
+"\\`\\~typing.Self\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1613,7 +1613,7 @@ msgstr ""
 #: pyodide.ffi.JsTypedArray:1
 msgid ""
 "Bases: :py:class:`~pyodide.ffi.JsBuffer`, :py:class:`~pyodide.ffi.JsArray`\\ "
-"[:py:class:`int`]"
+"\\[:py:class:`int`]"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1642,8 +1642,8 @@ msgid ""
 "example:  .. code-block:: python      from js import Array      def "
 "default_converter(value, convert, cache):         if not isinstance(value, "
 "Pair):             return value         result = Array.new() cache(value, "
-"result)         result.push(convert(value.first))         result."
-"push(convert(value.second))         return result"
+"result)         result.push(convert(value.first))         "
+"result.push(convert(value.second))         return result"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1676,18 +1676,18 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.create_once_callable:21
+#: pyodide.ffi.create_once_callable:22
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsOnceCallable\\``"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsOnceCallable\\``"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.create_proxy:3
 msgid ""
-"This allows explicit control over the lifetime of the :js:class:`~pyodide."
-"ffi.PyProxy` from Python: call the :py:meth:`~JsDoubleProxy.destroy` API "
-"when done."
+"This allows explicit control over the lifetime of "
+"the :js:class:`~pyodide.ffi.PyProxy` from Python: call "
+"the :py:meth:`~JsDoubleProxy.destroy` API when done."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1742,18 +1742,18 @@ msgstr ""
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.create_proxy:29
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsDoubleProxy\\`\\\\ \\\\\\[\\`\\`T\\`\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
+"\\`\\~pyodide.ffi.JsDoubleProxy\\`\\\\ \\\\\\[\\`\\`T\\`\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
 #: pyodide.ffi.destroy_proxies:3
 msgid ""
 "pyproxies must be a JavaScript Array of PyProxies. Intended for use with the "
-"arrays created from the \"pyproxies\" argument of :js:meth:`~pyodide.ffi."
-"PyProxy.toJs` and :py:func:`to_js`. This method is necessary because "
-"indexing the Array from Python automatically unwraps the PyProxy into the "
-"wrapped Python object."
+"arrays created from the \"pyproxies\" argument "
+"of :js:meth:`~pyodide.ffi.PyProxy.toJs` and :py:func:`to_js`. This method is "
+"necessary because indexing the Array from Python automatically unwraps the "
+"PyProxy into the wrapped Python object."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1762,9 +1762,9 @@ msgid ""
 "Registers ``jsproxy`` as a JavaScript module named ``name``. The module can "
 "then be imported from Python using the standard Python import system. If "
 "another module by the same name has already been imported, this won't have "
-"much effect unless you also delete the imported module from :py:data:`sys."
-"modules`. This is called by the JavaScript API :js:func:`pyodide."
-"registerJsModule`."
+"much effect unless you also delete the imported module "
+"from :py:data:`sys.modules`. This is called by the JavaScript "
+"API :js:func:`pyodide.registerJsModule`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1782,13 +1782,8 @@ msgstr ""
 msgid ""
 "Only works if JS Promise integration is enabled in the runtime and the "
 "current Python call stack was entered via :js:func:`pyodide.runPythonAsync`, "
-"by calling an async Python function, or via :js:func:`~pyodide.ffi."
-"PyCallable.callPromising`."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.run_sync:11
-msgid "This feature is not yet stable."
+"by calling an async Python function, or "
+"via :js:func:`~pyodide.ffi.PyCallable.callPromising`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:3
@@ -1796,8 +1791,9 @@ msgid ""
 "This is similar to :js:meth:`~pyodide.ffi.PyProxy.toJs`, but for use from "
 "Python. If the object can be implicitly translated to JavaScript, it will be "
 "returned unchanged. If the object cannot be converted into JavaScript, this "
-"method will return a :py:class:`JsProxy` of a :js:class:`~pyodide.ffi."
-"PyProxy`, as if you had used :func:`~pyodide.ffi.create_proxy`."
+"method will return a :py:class:`JsProxy` of "
+"a :js:class:`~pyodide.ffi.PyProxy`, as if you had "
+"used :func:`~pyodide.ffi.create_proxy`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:10
@@ -1832,9 +1828,10 @@ msgstr ""
 msgid ""
 "This converter if provided receives a (JavaScript) iterable of (JavaScript) "
 "pairs [key, value]. It is expected to return the desired result of the dict "
-"conversion. Some suggested values for this argument:    * ``js.Object."
-"fromEntries`` -- similar to the default behavior   * ``js.Map.new`` -- "
-"convert to a map   * ``js.Array.from`` -- convert to an array of entries"
+"conversion. Some suggested values for this argument:    * "
+"``js.Object.fromEntries`` -- similar to the default behavior   * "
+"``js.Map.new`` -- convert to a map   * ``js.Array.from`` -- convert to an "
+"array of entries"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:27
@@ -1894,19 +1891,25 @@ msgid ""
 "to be converted."
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:83
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:177
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_alias\\:"
+"\\`06c963c6fe5a8021\\``"
+msgstr ""
+
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:82
 msgid ""
 "Here are some examples demonstrating the usage of the ``default_converter`` "
 "argument."
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:86
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:85
 msgid ""
 "In addition to the normal conversions, convert JavaScript :js:class:`Date` "
 "objects to :py:class:`~datetime.datetime` objects:"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:89
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:88
 msgid ""
 "from datetime import datetime\n"
 "from js import Date\n"
@@ -1916,12 +1919,12 @@ msgid ""
 "    return value"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:98
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:97
 msgid ""
 "Don't create any PyProxies, require a complete conversion or raise an error:"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:105
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:104
 msgid ""
 "The second and third arguments are only needed for converting containers. "
 "The second argument is a conversion function which is used to convert the "
@@ -1930,7 +1933,7 @@ msgid ""
 "Consider the following example. Suppose we have a Python ``Pair`` class:"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:111
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:110
 msgid ""
 "class Pair:\n"
 "    def __init__(self, first, second):\n"
@@ -1938,13 +1941,13 @@ msgid ""
 "        self.second = second"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:118
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:117
 msgid ""
-"We can use the following ``default_converter`` to convert ``Pair`` to :js:"
-"class:`Array`:"
+"We can use the following ``default_converter`` to convert ``Pair`` "
+"to :js:class:`Array`:"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:121
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:120
 msgid ""
 "from js import Array\n"
 "\n"
@@ -1958,18 +1961,18 @@ msgid ""
 "    return result"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:138
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:137
 msgid "p = Pair(0, 0); p.first = p;"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:142
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:141
 msgid ""
 "Without ``cache(value, result);``, converting ``p`` would lead to an "
 "infinite recurse. With it, we can successfully convert ``p`` to an Array "
 "such that ``l[0] === l``."
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:146
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:145
 msgid ""
 "Here are some examples demonstrating the usage of the ``eager_converter`` "
 "argument. Calling `convert(value)` does the normal conversion, so setting "
@@ -1977,19 +1980,19 @@ msgid ""
 "(except for being slower):"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:151
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:150
 msgid ""
 "def apply_normal_conversion(value, convert, cacheConversion):\n"
 "    return convert(value)"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:157
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:156
 msgid ""
 "The following `eager_converter` will fail the conversion if a tuple is "
 "passed:"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:160
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:159
 msgid ""
 "from pyodide.ffi import ConversionError\n"
 "\n"
@@ -1999,11 +2002,11 @@ msgid ""
 "    return convert(value)"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:169
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:168
 msgid "The following `eager_converter` makes tuples into a `PyProxy`:"
 msgstr ""
 
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:171
+#: ../../../../src/py/_pyodide/_core_docs.py:docstring of pyodide.ffi.to_js:170
 msgid ""
 "def proxy_tuples(value, convert, cacheConversion):\n"
 "    if isinstance(value, tuple):\n"
@@ -2015,12 +2018,12 @@ msgstr ""
 #: _pyodide._importhook.JsFinder.unregister_js_module:1
 msgid ""
 "Unregisters a JavaScript module with given name that has been previously "
-"registered with :js:func:`pyodide.registerJsModule` or :py:func:`pyodide.ffi."
-"register_js_module`. If a JavaScript module with that name does not already "
-"exist, will raise an error. If the module has already been imported, this "
-"won't have much effect unless you also delete the imported module from :py:"
-"data:`sys.modules`. This is called by the JavaScript API :js:func:`pyodide."
-"unregisterJsModule`."
+"registered with :js:func:`pyodide.registerJsModule` "
+"or :py:func:`pyodide.ffi.register_js_module`. If a JavaScript module with "
+"that name does not already exist, will raise an error. If the module has "
+"already been imported, this won't have much effect unless you also delete "
+"the imported module from :py:data:`sys.modules`. This is called by the "
+"JavaScript API :js:func:`pyodide.unregisterJsModule`."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -2031,8 +2034,8 @@ msgstr ""
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
 #: pyodide.ffi.wrappers.add_event_listener:1:<autosummary>:1
 msgid ""
-":py:obj:`add_event_listener <pyodide.ffi.wrappers.add_event_listener>`\\ "
-"\\(elt\\, event\\, listener\\)"
+":py:obj:`add_event_listener <pyodide.ffi.wrappers.add_event_listener>`\\ \\"
+"(elt\\, event\\, listener\\)"
 msgstr ""
 
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
@@ -2047,8 +2050,8 @@ msgstr ""
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
 #: pyodide.ffi.wrappers.add_event_listener:1:<autosummary>:1
 msgid ""
-":py:obj:`clear_interval <pyodide.ffi.wrappers.clear_interval>`\\ "
-"\\(interval\\_retval\\)"
+":py:obj:`clear_interval <pyodide.ffi.wrappers.clear_interval>`\\ \\"
+"(interval\\_retval\\)"
 msgstr ""
 
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
@@ -2063,8 +2066,8 @@ msgstr ""
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
 #: pyodide.ffi.wrappers.add_event_listener:1:<autosummary>:1
 msgid ""
-":py:obj:`clear_timeout <pyodide.ffi.wrappers.clear_timeout>`\\ "
-"\\(timeout\\_retval\\)"
+":py:obj:`clear_timeout <pyodide.ffi.wrappers.clear_timeout>`\\ \\"
+"(timeout\\_retval\\)"
 msgstr ""
 
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
@@ -2078,8 +2081,9 @@ msgstr ""
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
 #: pyodide.ffi.wrappers.add_event_listener:1:<autosummary>:1
 msgid ""
-":py:obj:`remove_event_listener <pyodide.ffi.wrappers."
-"remove_event_listener>`\\ \\(elt\\, event\\, listener\\)"
+":py:obj:`remove_event_listener "
+"<pyodide.ffi.wrappers.remove_event_listener>`\\ \\(elt\\, event\\, "
+"listener\\)"
 msgstr ""
 
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
@@ -2122,9 +2126,8 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/pyodide/ffi/wrappers.py:docstring of
-#: pyodide.ffi.wrappers.set_interval:9 pyodide.ffi.wrappers.set_timeout:9
+#: pyodide.ffi.wrappers.set_interval:10 pyodide.ffi.wrappers.set_timeout:10
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:data\\:\\`\\~typing.Union\\`\\\\ \\\\"
-"\\[\\:py\\:class\\:\\`int\\`\\, \\:py\\:class\\:\\`\\~pyodide.ffi."
-"JsProxy\\`\\]`"
+":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`int\\` \\| "
+"\\:py\\:class\\:\\`\\~pyodide.ffi.JsProxy\\``"
 msgstr ""
