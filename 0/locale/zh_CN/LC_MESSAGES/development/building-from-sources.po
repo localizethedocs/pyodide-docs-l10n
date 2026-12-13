@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Pyodide 0.29.4\n"
+"Project-Id-Version: Pyodide 0.29.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-01 09:20+0000\n"
+"POT-Creation-Date: 2026-12-07 21:54+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -457,7 +457,7 @@ msgid ""
 "`PYODIDE_BASE_URL`: Base URL where Pyodide packages are deployed. It must "
 "end with a trailing `/`. Default: `./` to load Pyodide packages from the "
 "same base URL path as where `pyodide.js` is located. Example: `https://"
-"cdn.jsdelivr.net/pyodide/v0.29.4/full/`"
+"cdn.jsdelivr.net/pyodide/v0.29.5/full/`"
 msgstr ""
 
 #: ../../../development/building-from-sources.md:254
