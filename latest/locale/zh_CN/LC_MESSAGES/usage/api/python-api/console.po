@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 12:10+0000\n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -251,8 +251,8 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
-#: pyodide.console.Console.formatsyntaxerror:8
-#: pyodide.console.Console.formattraceback:7 pyodide.console.repr_shorten:32
+#: pyodide.console.Console.formatsyntaxerror:9
+#: pyodide.console.Console.formattraceback:8 pyodide.console.repr_shorten:33
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`str\\``"
 msgstr ""
 
@@ -278,9 +278,11 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
-#: pyodide.console.Console.persistent_redirect_streams:4
-#: pyodide.console.Console.persistent_restore_streams:4
-msgid ":sphinx_autodoc_typehints_type:`\\:py\\:obj\\:\\`None\\``"
+#: pyodide.console.Console.persistent_redirect_streams:3
+#: pyodide.console.Console.persistent_restore_streams:3
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_constant\\:"
+"\\`None\\``"
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
@@ -314,10 +316,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
-#: pyodide.console.Console.push:15 pyodide.console.Console.runsource:7
+#: pyodide.console.Console.push:16 pyodide.console.Console.runsource:8
 msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
-"\\`\\~pyodide.console.ConsoleFuture\\``"
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_alias\\:"
+"\\`602ea77637e38956\\``"
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
@@ -331,10 +333,11 @@ msgid "This supports nesting."
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
-#: pyodide.console.Console.redirect_streams:6
+#: pyodide.console.Console.redirect_streams:5
 msgid ""
 ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
-"\\`\\~collections.abc.Generator\\`\\\\ \\\\\\[\\:py\\:obj\\:\\`None\\`\\]`"
+"\\`\\~collections.abc.Generator\\`\\\\ \\\\\\"
+"[\\:sphinx\\_autodoc\\_typehints\\_constant\\:\\`None\\`\\]`"
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
@@ -343,8 +346,10 @@ msgid "Execute a code object and return the result."
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of
-#: pyodide.console.Console.runcode:7
-msgid ":sphinx_autodoc_typehints_type:`\\:py\\:data\\:\\`\\~typing.Any\\``"
+#: pyodide.console.Console.runcode:8
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_alias\\:"
+"\\`e6e03d41f643e361\\``"
 msgstr ""
 
 #: ../../../../src/py/pyodide/console.py:docstring of

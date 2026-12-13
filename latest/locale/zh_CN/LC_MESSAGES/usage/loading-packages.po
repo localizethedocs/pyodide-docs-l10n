@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 12:10+0000\n"
+"POT-Creation-Date: 2026-12-07 22:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -290,11 +290,12 @@ msgstr ""
 
 #: ../../../usage/loading-packages.md:181
 msgid ""
-"{js:func}`~pyodide.loadPackage` returns a {js:class}`Promise` which resolves "
-"when all the packages are finished loading:"
+"{js:func}`~pyodide.loadPackage` returns a {js:class}`Promise`. If every "
+"package loads successfully, the Promise resolves with the data for the "
+"packages installed by the call:"
 msgstr ""
 
-#: ../../../usage/loading-packages.md:184
+#: ../../../usage/loading-packages.md:185
 msgid ""
 "let pyodide;\n"
 "async function main() {\n"
@@ -303,4 +304,13 @@ msgid ""
 "  // matplotlib is now available\n"
 "}\n"
 "main();\n"
+msgstr ""
+
+#: ../../../usage/loading-packages.md:195
+msgid ""
+"If one or more packages fail to load, the other attempts are allowed to "
+"settle and the Promise rejects with an `AggregateError`. Its `errors` "
+"property contains the original errors. Packages installed successfully by "
+"the same call remain installed; the rejection does not roll back a partially "
+"successful installation."
 msgstr ""
