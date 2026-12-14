@@ -921,6 +921,3 @@ msgstr ""
 #: ../../../pyodide xbuildenv versions:1
 msgid "pyodide xbuildenv versions [OPTIONS]"
 msgstr ""
-
-#~ msgid "pyodide app recipes [OPTIONS] [TARGETS]..."
-#~ msgstr "pyodide app recipes [OPTIONS] [TARGETS]..."
