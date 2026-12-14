@@ -718,7 +718,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:99
 msgid "Version 314.0.7"
-msgstr ""
+msgstr "314.0.7 版本"
 
 #: ../../../project/changelog.md:101
 msgid "_September 14, 2026_"
@@ -736,7 +736,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:110
 msgid "Version 314.0.6"
-msgstr ""
+msgstr "314.0.6 版本"
 
 #: ../../../project/changelog.md:112
 msgid "_August 25, 2026_"
@@ -770,7 +770,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:130
 msgid "Version 314.0.5"
-msgstr ""
+msgstr "314.0.5 版本"
 
 #: ../../../project/changelog.md:132
 msgid "_August 15, 2026_"
@@ -824,7 +824,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:156
 msgid "Version 314.0.4"
-msgstr ""
+msgstr "314.0.4 版本"
 
 #: ../../../project/changelog.md:158
 msgid "_August 4, 2026_"
@@ -838,7 +838,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:163
 msgid "Version 314.0.3"
-msgstr ""
+msgstr "314.0.3 版本"
 
 #: ../../../project/changelog.md:165
 msgid "_July 24, 2026_"
@@ -1190,7 +1190,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:330
 msgid "Version 0.29.5"
-msgstr ""
+msgstr "0.29.5 版本"
 
 #: ../../../project/changelog.md:332 ../../../project/changelog.md:626
 msgid "_September 15, 2026_"
@@ -1800,7 +1800,7 @@ msgstr ""
 
 #: ../../../project/changelog.md:624
 msgid "Version 0.27.8"
-msgstr ""
+msgstr "0.27.8 版本"
 
 #: ../../../project/changelog.md:630
 msgid "Version 0.27.7"
