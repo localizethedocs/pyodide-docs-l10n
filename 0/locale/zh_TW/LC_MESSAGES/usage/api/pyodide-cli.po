@@ -179,7 +179,7 @@ msgstr ""
 
 #: ../../../pyodide app recipes:1
 msgid "pyodide app recipes [OPTIONS] [TARGETS]..."
-msgstr "pyodide app recipes [OPTIONS] [TARGETS]..."
+msgstr ""
 
 #: ../../../pyodide app recipes:1
 msgid ""

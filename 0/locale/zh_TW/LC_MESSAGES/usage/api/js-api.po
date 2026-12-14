@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 0.29.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-01 09:20+0000\n"
+"POT-Creation-Date: 2026-12-07 21:54+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,7 +35,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:12:<autosummary>:1
 msgid ":any:`PyodideAPI <exports.PyodideAPI>`\\"
-msgstr ":any:`PyodideAPI <exports.PyodideAPI>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:12:<autosummary>:1
 msgid "The return type of :js:func:`~exports.loadPyodide`."
@@ -43,7 +43,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:12:<autosummary>:1
 msgid ":any:`PyodideConfig <exports.PyodideConfig>`\\"
-msgstr ":any:`PyodideConfig <exports.PyodideConfig>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:11
 #: ../../../usage/api/js-api.md:12:<autosummary>:1
@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:12:<autosummary>:1
 msgid ":any:`version <exports.version>`\\"
-msgstr ":any:`version <exports.version>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:253 ../../../usage/api/js-api.md:282
 #: ../../../usage/api/js-api.md:12:<autosummary>:1
@@ -368,7 +368,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`Lockfile <pyodide.Lockfile>`\\"
-msgstr ":any:`Lockfile <pyodide.Lockfile>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:5
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -377,7 +377,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`LockfileInfo <pyodide.LockfileInfo>`\\"
-msgstr ":any:`LockfileInfo <pyodide.LockfileInfo>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid "The lockfile platform info."
@@ -385,7 +385,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`LockfilePackage <pyodide.LockfilePackage>`\\"
-msgstr ":any:`LockfilePackage <pyodide.LockfilePackage>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:78
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -394,11 +394,11 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`PackageData <pyodide.PackageData>`\\"
-msgstr ":any:`PackageData <pyodide.PackageData>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`ERRNO_CODES <pyodide.ERRNO_CODES>`\\"
-msgstr ":any:`ERRNO_CODES <pyodide.ERRNO_CODES>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:181
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -407,7 +407,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`FS <pyodide.FS>`\\"
-msgstr ":any:`FS <pyodide.FS>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:190
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -418,7 +418,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`PATH <pyodide.PATH>`\\"
-msgstr ":any:`PATH <pyodide.PATH>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:211
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -429,7 +429,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":ref:`canvas <js-api-pyodide-canvas>`\\"
-msgstr ":ref:`canvas <js-api-pyodide-canvas>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid "APIs to set a canvas for rendering graphics."
@@ -437,7 +437,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":ref:`ffi <js-api-pyodide-ffi>`\\"
-msgstr ":ref:`ffi <js-api-pyodide-ffi>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid "Foreign function interface classes."
@@ -445,7 +445,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`globals <pyodide.globals>`\\"
-msgstr ":any:`globals <pyodide.globals>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:224
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -454,7 +454,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`loadedPackages <pyodide.loadedPackages>`\\"
-msgstr ":any:`loadedPackages <pyodide.loadedPackages>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ""
@@ -464,7 +464,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`lockfile <pyodide.lockfile>`\\"
-msgstr ":any:`lockfile <pyodide.lockfile>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid "Returns the pyodide lockfile used to load the current Pyodide instance."
@@ -472,7 +472,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`lockfileBaseUrl <pyodide.lockfileBaseUrl>`\\"
-msgstr ":any:`lockfileBaseUrl <pyodide.lockfileBaseUrl>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:260
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -483,7 +483,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`pyodide_py <pyodide.pyodide_py>`\\"
-msgstr ":any:`pyodide_py <pyodide.pyodide_py>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:270
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
@@ -492,7 +492,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`version <pyodide.version>`\\"
-msgstr ":any:`version <pyodide.version>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`checkInterrupt <pyodide.checkInterrupt>`\\ **\\(\\)**"
@@ -568,7 +568,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid ":any:`registerComlink <pyodide.registerComlink>`\\ **\\(Comlink\\)**"
-msgstr ":any:`registerComlink <pyodide.registerComlink>`\\ **\\(Comlink\\)**"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:25:<autosummary>:1
 msgid "Tell Pyodide about Comlink."
@@ -1517,11 +1517,11 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`TypedArray <pyodide.ffi.TypedArray>`\\"
-msgstr ":any:`TypedArray <pyodide.ffi.TypedArray>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyAsyncGenerator <pyodide.ffi.PyAsyncGenerator>`\\"
-msgstr ":any:`PyAsyncGenerator <pyodide.ffi.PyAsyncGenerator>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:12
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1533,7 +1533,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyAsyncIterable <pyodide.ffi.PyAsyncIterable>`\\"
-msgstr ":any:`PyAsyncIterable <pyodide.ffi.PyAsyncIterable>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:48
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1545,7 +1545,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyAsyncIterator <pyodide.ffi.PyAsyncIterator>`\\"
-msgstr ":any:`PyAsyncIterator <pyodide.ffi.PyAsyncIterator>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:66
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1556,7 +1556,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyAwaitable <pyodide.ffi.PyAwaitable>`\\"
-msgstr ":any:`PyAwaitable <pyodide.ffi.PyAwaitable>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:88
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1568,7 +1568,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyBuffer <pyodide.ffi.PyBuffer>`\\"
-msgstr ":any:`PyBuffer <pyodide.ffi.PyBuffer>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:131
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1579,7 +1579,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyBufferView <pyodide.ffi.PyBufferView>`\\"
-msgstr ":any:`PyBufferView <pyodide.ffi.PyBufferView>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid "A class to allow access to Python data buffers from JavaScript."
@@ -1587,7 +1587,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyCallable <pyodide.ffi.PyCallable>`\\"
-msgstr ":any:`PyCallable <pyodide.ffi.PyCallable>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:344
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1598,7 +1598,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyDict <pyodide.ffi.PyDict>`\\"
-msgstr ":any:`PyDict <pyodide.ffi.PyDict>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:517
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
@@ -1609,7 +1609,7 @@ msgstr ""
 
 #: ../../../usage/api/js-api.md:55:<autosummary>:1
 msgid ":any:`PyGenerator <pyodide.ffi.PyGenerator>`\\"
-msgstr ":any:`PyGenerator <pyodide.ffi.PyGenerator>`\\"
+msgstr ""
 
 #: ../../../usage/api/js-api.md:530
 #: ../../../usage/api/js-api.md:55:<autosummary>:1

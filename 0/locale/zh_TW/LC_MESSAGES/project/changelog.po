@@ -23,7 +23,7 @@ msgstr "變更日誌"
 
 #: ../../../project/changelog.md:18
 msgid "Version 0.29.5"
-msgstr ""
+msgstr "0.29.5 版本"
 
 #: ../../../project/changelog.md:20
 msgid "_September 15, 2026_"
