@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 00:04:08 +0900",
-      "hash" : "9437804f861a401d4d230d6b6a88d768774015d2",
-      "title" : "TST Run more cmdline runner tests in Windows (#6608)"
+      "date" : "2026-12-15 13:41:32 +0900",
+      "hash" : "88208af92bfa72a3f55cda343df2de751f401958",
+      "title" : "Bump the github-actions group across 1 directory with 3 updates (#6634)"
     }
   },
   "type" : "branch",
