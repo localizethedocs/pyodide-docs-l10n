@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -164,59 +164,59 @@ msgstr ""
 msgid "JavaScript"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74
+#: ../../../usage/type-conversions.md:76
 msgid "{py:class}`int`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74
+#: ../../../usage/type-conversions.md:76
 msgid "{js:data}`Number` or {js:data}`BigInt`\\*"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74
+#: ../../../usage/type-conversions.md:77
 msgid "{py:class}`float`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:77 ../../../usage/type-conversions.md:102
 msgid "{js:data}`Number`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:78 ../../../usage/type-conversions.md:104
 msgid "{py:class}`str`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:78 ../../../usage/type-conversions.md:104
 msgid "{js:data}`String`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:79 ../../../usage/type-conversions.md:105
 msgid "{py:class}`bool`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:79 ../../../usage/type-conversions.md:105
 msgid "{js:data}`Boolean`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:80 ../../../usage/type-conversions.md:106
 msgid "{py:data}`None`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:80 ../../../usage/type-conversions.md:106
 msgid "{js:data}`undefined`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:81 ../../../usage/type-conversions.md:107
 msgid "{py:data}`pyodide.ffi.jsnull`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:81 ../../../usage/type-conversions.md:107
 msgid "{js:data}`null`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:82 ../../../usage/type-conversions.md:103
 msgid "{py:data}`pyodide.ffi.JsBigInt`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:74 ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:82 ../../../usage/type-conversions.md:103
 msgid "{js:data}`BigInt`"
 msgstr ""
 
@@ -245,7 +245,7 @@ msgid ""
 "Python:"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:100
+#: ../../../usage/type-conversions.md:102
 msgid "{py:class}`int` or {py:class}`float` as appropriate\\*"
 msgstr ""
 
@@ -278,7 +278,7 @@ msgid ""
 "supported on a {py:class}`~pyodide.ffi.JsProxy`:"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:126
+#: ../../../usage/type-conversions.md:128
 msgid "`str(proxy)`"
 msgstr ""
 
@@ -287,12 +287,12 @@ msgstr ""
 msgid "`x.toString()`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:128
+#: ../../../usage/type-conversions.md:129
 msgid "`repr(proxy)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:129
-#: ../../../usage/type-conversions.md:277
+#: ../../../usage/type-conversions.md:130
+#: ../../../usage/type-conversions.md:278
 msgid "`proxy.foo`"
 msgstr ""
 
@@ -301,8 +301,8 @@ msgstr ""
 msgid "`x.foo`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:130
-#: ../../../usage/type-conversions.md:278
+#: ../../../usage/type-conversions.md:131
+#: ../../../usage/type-conversions.md:279
 msgid "`proxy.foo = bar`"
 msgstr ""
 
@@ -311,7 +311,7 @@ msgstr ""
 msgid "`x.foo = bar`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:131
+#: ../../../usage/type-conversions.md:132
 msgid "`del proxy.foo`"
 msgstr ""
 
@@ -319,7 +319,7 @@ msgstr ""
 msgid "`delete x.foo`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:132
+#: ../../../usage/type-conversions.md:133
 msgid "`hasattr(proxy, \"foo\")`"
 msgstr ""
 
@@ -327,8 +327,8 @@ msgstr ""
 msgid "`\"foo\" in x`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:133
-#: ../../../usage/type-conversions.md:281
+#: ../../../usage/type-conversions.md:134
+#: ../../../usage/type-conversions.md:282
 msgid "`proxy(...)`"
 msgstr ""
 
@@ -337,8 +337,8 @@ msgstr ""
 msgid "`x(...)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:134
-#: ../../../usage/type-conversions.md:282
+#: ../../../usage/type-conversions.md:135
+#: ../../../usage/type-conversions.md:283
 msgid "`proxy.foo(...)`"
 msgstr ""
 
@@ -347,15 +347,15 @@ msgstr ""
 msgid "`x.foo(...)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:135
+#: ../../../usage/type-conversions.md:136
 msgid "{any}`proxy.new(...)<JsProxy.new>`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:135
+#: ../../../usage/type-conversions.md:136
 msgid "`new X(...)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:136
+#: ../../../usage/type-conversions.md:137
 msgid "`len(proxy)`"
 msgstr ""
 
@@ -363,8 +363,8 @@ msgstr ""
 msgid "`x.length` or `x.size`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:137
-#: ../../../usage/type-conversions.md:276
+#: ../../../usage/type-conversions.md:138
+#: ../../../usage/type-conversions.md:277
 msgid "`foo in proxy`"
 msgstr ""
 
@@ -372,7 +372,7 @@ msgstr ""
 msgid "`x.has(foo)` or `x.includes(foo)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:138
+#: ../../../usage/type-conversions.md:139
 msgid "`proxy[foo]`"
 msgstr ""
 
@@ -380,7 +380,7 @@ msgstr ""
 msgid "`x.get(foo)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:139
+#: ../../../usage/type-conversions.md:140
 msgid "`proxy[foo] = bar`"
 msgstr ""
 
@@ -388,7 +388,7 @@ msgstr ""
 msgid "`x.set(foo, bar)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:140
+#: ../../../usage/type-conversions.md:141
 msgid "`del proxy[foo]`"
 msgstr ""
 
@@ -396,7 +396,7 @@ msgstr ""
 msgid "`x.delete(foo)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:141
+#: ../../../usage/type-conversions.md:142
 msgid "`proxy1 == proxy2`"
 msgstr ""
 
@@ -404,7 +404,7 @@ msgstr ""
 msgid "`x === y`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:142
+#: ../../../usage/type-conversions.md:143
 msgid "`proxy.typeof`"
 msgstr ""
 
@@ -412,7 +412,7 @@ msgstr ""
 msgid "`typeof x`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:143
+#: ../../../usage/type-conversions.md:144
 msgid "`iter(proxy)`"
 msgstr ""
 
@@ -420,7 +420,7 @@ msgstr ""
 msgid "`x[Symbol.iterator]()`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:144
+#: ../../../usage/type-conversions.md:145
 msgid "`aiter(proxy)`"
 msgstr ""
 
@@ -428,7 +428,7 @@ msgstr ""
 msgid "`x[Symbol.asyncIterator]()`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:145
+#: ../../../usage/type-conversions.md:146
 msgid "`next(proxy)`"
 msgstr ""
 
@@ -437,12 +437,12 @@ msgstr ""
 msgid "`x.next()`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:146
+#: ../../../usage/type-conversions.md:147
 msgid "`anext(proxy)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:147
-#: ../../../usage/type-conversions.md:292
+#: ../../../usage/type-conversions.md:148
+#: ../../../usage/type-conversions.md:293
 msgid "`await proxy`"
 msgstr ""
 
@@ -451,7 +451,7 @@ msgstr ""
 msgid "`await x`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:148
+#: ../../../usage/type-conversions.md:149
 msgid "`proxy.__exit__()`"
 msgstr ""
 
@@ -459,7 +459,7 @@ msgstr ""
 msgid "`x[Symbol.dispose]()`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:149
+#: ../../../usage/type-conversions.md:150
 msgid "`proxy.__aexit__()`"
 msgstr ""
 
@@ -552,7 +552,7 @@ msgid ""
 "`array[7]`. For these cases, we translate:"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:216
+#: ../../../usage/type-conversions.md:218
 msgid "`proxy[idx]`"
 msgstr ""
 
@@ -560,7 +560,7 @@ msgstr ""
 msgid "`array[idx]`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:218
+#: ../../../usage/type-conversions.md:219
 msgid "`proxy[idx] = val`"
 msgstr ""
 
@@ -568,7 +568,7 @@ msgstr ""
 msgid "`array[idx] = val`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:219
+#: ../../../usage/type-conversions.md:220
 msgid "`idx in proxy`"
 msgstr ""
 
@@ -576,7 +576,7 @@ msgstr ""
 msgid "`idx in array`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:220
+#: ../../../usage/type-conversions.md:221
 msgid "`del proxy[idx]`"
 msgstr ""
 
@@ -653,7 +653,7 @@ msgid ""
 "a {py:class}`~pyodide.ffi.JsProxy`. The following operations are supported:"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:274
+#: ../../../usage/type-conversions.md:276
 msgid "`proxy.toString()`"
 msgstr ""
 
@@ -665,7 +665,7 @@ msgstr ""
 msgid "`hasattr(x, 'foo')`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:279
+#: ../../../usage/type-conversions.md:280
 msgid "`delete proxy.foo`"
 msgstr ""
 
@@ -673,7 +673,7 @@ msgstr ""
 msgid "`del x.foo`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:280
+#: ../../../usage/type-conversions.md:281
 msgid "`Object.getOwnPropertyNames(proxy)`"
 msgstr ""
 
@@ -681,7 +681,7 @@ msgstr ""
 msgid "`dir(x)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:283
+#: ../../../usage/type-conversions.md:284
 msgid "`proxy.length`"
 msgstr ""
 
@@ -689,7 +689,7 @@ msgstr ""
 msgid "`len(x)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:284
+#: ../../../usage/type-conversions.md:285
 msgid "`proxy.has(foo)`"
 msgstr ""
 
@@ -697,7 +697,7 @@ msgstr ""
 msgid "`foo in x`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:285
+#: ../../../usage/type-conversions.md:286
 msgid "`proxy.get(foo)`"
 msgstr ""
 
@@ -705,7 +705,7 @@ msgstr ""
 msgid "`x[foo]`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:286
+#: ../../../usage/type-conversions.md:287
 msgid "`proxy.set(foo, bar)`"
 msgstr ""
 
@@ -713,7 +713,7 @@ msgstr ""
 msgid "`x[foo] = bar`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:287
+#: ../../../usage/type-conversions.md:288
 msgid "`proxy.delete(foo)`"
 msgstr ""
 
@@ -721,7 +721,7 @@ msgstr ""
 msgid "`del x[foo]`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:288
+#: ../../../usage/type-conversions.md:289
 msgid "`proxy.type`"
 msgstr ""
 
@@ -729,7 +729,7 @@ msgstr ""
 msgid "`type(x)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:289
+#: ../../../usage/type-conversions.md:290
 msgid "`proxy[Symbol.iterator]()`"
 msgstr ""
 
@@ -737,7 +737,7 @@ msgstr ""
 msgid "`iter(x)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:290
+#: ../../../usage/type-conversions.md:291
 msgid "`proxy[Symbol.asyncIterator]()`"
 msgstr ""
 
@@ -745,7 +745,7 @@ msgstr ""
 msgid "`aiter(x)`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:291
+#: ../../../usage/type-conversions.md:292
 msgid "`proxy.next()`"
 msgstr ""
 
@@ -796,39 +796,40 @@ msgid ""
 "conversions:"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
+#: ../../../usage/type-conversions.md:331
 msgid "{py:class}`list`, {py:class}`tuple`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:331
+#: ../../../usage/type-conversions.md:392
 msgid "{js:class}`Array`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:332
+#: ../../../usage/type-conversions.md:393
+#: ../../../usage/type-conversions.md:394
 msgid "{py:class}`dict`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
+#: ../../../usage/type-conversions.md:332
 msgid "{js:data}`Object`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:333
+#: ../../../usage/type-conversions.md:395
 msgid "{py:class}`set`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:333
+#: ../../../usage/type-conversions.md:395
 msgid "{js:class}`Set`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
+#: ../../../usage/type-conversions.md:334
 msgid "{external:doc}`a buffer <c-api/buffer>`\\*"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:329
+#: ../../../usage/type-conversions.md:334
 msgid "{js:class}`TypedArray`"
 msgstr ""
 
@@ -909,15 +910,15 @@ msgid ""
 "conversions:"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:392
 msgid "{py:class}`list`"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:393
 msgid "{js:data}`Object`\\*"
 msgstr ""
 
-#: ../../../usage/type-conversions.md:390
+#: ../../../usage/type-conversions.md:394
 msgid "{js:class}`Map`"
 msgstr ""
 

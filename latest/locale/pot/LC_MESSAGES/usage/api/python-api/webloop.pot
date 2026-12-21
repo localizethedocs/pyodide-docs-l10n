@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -265,8 +265,8 @@ msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of pyodide.webloop.WebLoop:3
 msgid ""
-"Schedules tasks on the browser event loop. Does no lifecycle management and "
-"runs forever."
+"Schedules tasks on the browser event loop. It cannot be stopped, the only "
+"lifecycle management it does is :py:meth:`~asyncio.loop.close`."
 msgstr ""
 
 #: ../../../../src/py/pyodide/webloop.py:docstring of pyodide.webloop.WebLoop:6

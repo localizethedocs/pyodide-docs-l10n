@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -534,11 +534,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsArray.to_py:18 pyodide.ffi.JsProxy.as_object_map:22
-#: pyodide.ffi.JsProxy.as_py_json:10 pyodide.ffi.JsProxy.object_entries:4
-#: pyodide.ffi.JsProxy.object_keys:4 pyodide.ffi.JsProxy.object_values:4
-#: pyodide.ffi.JsProxy.to_py:18 pyodide.ffi.create_once_callable:8
-#: pyodide.ffi.to_js:53
+#: pyodide.ffi.JsArray.to_py:18 pyodide.ffi.JsProxy.as_py_json:10
+#: pyodide.ffi.JsProxy.object_entries:4 pyodide.ffi.JsProxy.object_keys:4
+#: pyodide.ffi.JsProxy.object_values:4 pyodide.ffi.JsProxy.to_py:18
+#: pyodide.ffi.create_once_callable:8 pyodide.ffi.to_js:53
 msgid "Examples"
 msgstr ""
 
@@ -1173,8 +1172,8 @@ msgstr ""
 #: pyodide.ffi.JsMutableMap:7
 msgid ""
 "Instances of the JavaScript builtin ``Map`` class are ``JsMutableMap`` s. "
-"Also proxies returned by :py:meth:`JsProxy.as_object_map` are instances of "
-"``JsMap`` ."
+"Also proxies of plain objects returned by :py:meth:`JsProxy.as_py_json` are "
+"instances of ``JsMutableMap``."
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of
@@ -1354,70 +1353,6 @@ msgid ""
 "For more information see the :ref:`type-translations` documentation. In "
 "particular, see :ref:`the list of __dunder__ methods <type-translations-"
 "jsproxy>` that are (conditionally) implemented on :py:class:`JsProxy`."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:1
-msgid "Returns a new JsProxy that treats the object as a map."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:3
-msgid ""
-"The "
-"methods :py:func:`~operator.__getitem__`, :py:func:`~operator.__setitem__`, :py:func:`~operator.__contains__`, :py:meth:`~object.__len__`, "
-"etc will perform lookups via ``object[key]`` or similar."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:8
-msgid ""
-"Note that ``len(x.as_object_map())`` evaluates in O(n) time (it iterates "
-"over the object and counts how many :js:func:`~Reflect.ownKeys` it has). If "
-"you need to compute the length in O(1) time, use a real :js:class:`Map` "
-"instead."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:15
-msgid "Use :py:meth:`JsProxy.as_py_json` instead."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:18
-msgid ""
-"If ``True``, any \"plain old objects\" stored as values in the object will "
-"be wrapped in `as_object_map` themselves."
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:50
-msgid ""
-":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
-"\\`\\~pyodide.ffi.JsMutableMap\\`\\\\ \\\\\\[\\:py\\:class\\:\\`str\\`\\, "
-"\\:py\\:data\\:\\`\\~typing.Any\\`\\]`"
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:26
-msgid "Normally you have to access the properties of ``o`` as attributes:"
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:34
-msgid "``as_object_map`` allows us to access the property with ``getitem``:"
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:39
-msgid ""
-"The inner object is not subscriptable because ``hereditary`` is ``False``:"
-msgstr ""
-
-#: ../../../../src/py/_pyodide/_core_docs.py:docstring of
-#: pyodide.ffi.JsProxy.as_object_map:45
-msgid ""
-"When ``hereditary`` is ``True``, the inner object is also subscriptable:"
 msgstr ""
 
 #: ../../../../src/py/_pyodide/_core_docs.py:docstring of

@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -124,21 +125,25 @@ msgid "{py:func}`asyncio.run`"
 msgstr ""
 
 #: ../../../usage/async-safety.md:52
+msgid "{py:meth}`asyncio.Runner.run`"
+msgstr ""
+
+#: ../../../usage/async-safety.md:53
 msgid ""
 "Blocking socket and TLS operations with {ref}`Node.js sockets <node-socket>`"
 msgstr ""
 
-#: ../../../usage/async-safety.md:53
+#: ../../../usage/async-safety.md:54
 msgid "Any other function that calls one of these functions"
 msgstr ""
 
-#: ../../../usage/async-safety.md:55
+#: ../../../usage/async-safety.md:56
 msgid ""
 "Calling one of these functions works like a hidden `await`. Consider the "
 "following example:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:58
+#: ../../../usage/async-safety.md:59
 msgid ""
 "import asyncio\n"
 "import time\n"
@@ -158,14 +163,14 @@ msgid ""
 "await main()\n"
 msgstr ""
 
-#: ../../../usage/async-safety.md:77
+#: ../../../usage/async-safety.md:78
 msgid ""
 "In native Python, {py:func}`time.sleep` blocks the thread, so `ticker()` "
 "cannot start until `main()` reaches `await task`. With stack switching, "
 "`ticker()` runs while `main()` is suspended in {py:func}`time.sleep`:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:81
+#: ../../../usage/async-safety.md:82
 msgid ""
 "# Native Python     # Pyodide with stack switching\n"
 "before sleep        before sleep\n"
@@ -175,18 +180,18 @@ msgid ""
 "tick 2              after sleep\n"
 msgstr ""
 
-#: ../../../usage/async-safety.md:90
+#: ../../../usage/async-safety.md:91
 msgid "An example of thread unsafety"
 msgstr ""
 
-#: ../../../usage/async-safety.md:92
+#: ../../../usage/async-safety.md:93
 msgid ""
 "Here is an example of race conditions caused by mixing thread unsafe code "
 "with stack switching. To exhibit thread unsafety, we start two virtual "
 "threads that manipulate the same data."
 msgstr ""
 
-#: ../../../usage/async-safety.md:96
+#: ../../../usage/async-safety.md:97
 msgid ""
 "pyodide.runPython(`\n"
 "  import time\n"
@@ -205,15 +210,15 @@ msgid ""
 "console.log(pyodide.globals.get(\"balance\")); // 80, not 70\n"
 msgstr ""
 
-#: ../../../usage/async-safety.md:113
+#: ../../../usage/async-safety.md:114
 msgid "Both calls read the balance before either one writes it:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:129
+#: ../../../usage/async-safety.md:130
 msgid "The same happens with tasks started from Python:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:131
+#: ../../../usage/async-safety.md:132
 msgid ""
 "import asyncio\n"
 "import time\n"
@@ -230,24 +235,24 @@ msgid ""
 "print(balance)  # 80, not 70\n"
 msgstr ""
 
-#: ../../../usage/async-safety.md:147
+#: ../../../usage/async-safety.md:148
 msgid ""
 "In native Python, {py:func}`time.sleep` blocks the thread, so each "
 "`withdraw()` task runs to the end before the next one starts, and the "
 "balance is `70`."
 msgstr ""
 
-#: ../../../usage/async-safety.md:150
+#: ../../../usage/async-safety.md:151
 msgid "Making it thread safe"
 msgstr ""
 
-#: ../../../usage/async-safety.md:152
+#: ../../../usage/async-safety.md:153
 msgid ""
 "To make it thread safe, we need to make it async-safe. The asynchronous "
 "version should be written as follows:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:154
+#: ../../../usage/async-safety.md:155
 msgid ""
 "lock = asyncio.Lock()\n"
 "balance = 100\n"
@@ -260,7 +265,7 @@ msgid ""
 "        balance = current - amount\n"
 msgstr ""
 
-#: ../../../usage/async-safety.md:166
+#: ../../../usage/async-safety.md:167
 msgid ""
 "For the synchronous version, we can't use a normal synchronous {py:class}"
 "`threading.Lock` because all virtual threads run on the same real thread, so "
@@ -268,11 +273,11 @@ msgid ""
 "need a lock that stack switches:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:171
+#: ../../../usage/async-safety.md:172
 msgid "The synchronous version requires a stack switching lock:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:172
+#: ../../../usage/async-safety.md:173
 msgid ""
 "class Lock:\n"
 "    def __init__(self):\n"
@@ -285,11 +290,11 @@ msgid ""
 "        self._lock.release()\n"
 msgstr ""
 
-#: ../../../usage/async-safety.md:184
+#: ../../../usage/async-safety.md:185
 msgid "Then we put this lock around the critical section:"
 msgstr ""
 
-#: ../../../usage/async-safety.md:185
+#: ../../../usage/async-safety.md:186
 msgid ""
 "lock = Lock()\n"
 "balance = 100\n"
