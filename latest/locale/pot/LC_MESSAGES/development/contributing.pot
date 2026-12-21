@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 12:10+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../../development/contributing.md:3
-#: ../../../development/contributing.md:102
+#: ../../../development/contributing.md:111
 msgid "How to Contribute"
 msgstr ""
 
@@ -190,28 +190,44 @@ msgid ""
 msgstr ""
 
 #: ../../../development/contributing.md:87
+msgid ""
+"CI checks that every pull request adds a changelog entry with a {pr} "
+"reference. If a change is not user-facing (e.g. CI, tests, or refactoring), "
+"a maintainer can apply the `skip-changelog` label to the pull request "
+"instead. Pull requests with this label must not add or modify any changelog "
+"entries."
+msgstr ""
+
+#: ../../../development/contributing.md:92
+msgid ""
+"Maintainers making pull requests that only edit the changelog (e.g. fixing "
+"or reorganizing existing entries) can apply the `modify-changelog` label to "
+"skip the changelog check entirely."
+msgstr ""
+
+#: ../../../development/contributing.md:96
 msgid "Bugs & Issues"
 msgstr ""
 
-#: ../../../development/contributing.md:89
+#: ../../../development/contributing.md:98
 msgid ""
 "We use [Github Issues](https://github.com/pyodide/pyodide/issues) for "
-"announcing and discussing bugs and features. Use [this link](https://github."
-"com/pyodide/pyodide/issues/new) to report a bug or issue. We provide a "
-"template to give you a guide for how to file optimally. If you have the "
+"announcing and discussing bugs and features. Use [this link](https://"
+"github.com/pyodide/pyodide/issues/new) to report a bug or issue. We provide "
+"a template to give you a guide for how to file optimally. If you have the "
 "chance, please search the existing issues before reporting a bug. It's "
 "possible that someone else has already reported your error. This doesn't "
 "always work, and sometimes it's hard to know what to search for, so consider "
 "this extra credit. We won't mind if you accidentally file a duplicate report."
 msgstr ""
 
-#: ../../../development/contributing.md:99
+#: ../../../development/contributing.md:108
 msgid ""
 "Core contributors are monitoring new issues & comments all the time, and "
 "will label & organize issues to align with development priorities."
 msgstr ""
 
-#: ../../../development/contributing.md:104
+#: ../../../development/contributing.md:113
 msgid ""
 "Pull requests are the primary mechanism we use to change Pyodide. GitHub "
 "itself has some [great documentation](https://help.github.com/articles/about-"
@@ -221,18 +237,18 @@ msgid ""
 "create pull requests to bring those changes into the source repository."
 msgstr ""
 
-#: ../../../development/contributing.md:112
+#: ../../../development/contributing.md:121
 msgid "Please make pull requests against the `main` branch."
 msgstr ""
 
-#: ../../../development/contributing.md:114
+#: ../../../development/contributing.md:123
 msgid ""
 "If you’re looking for a way to jump in and contribute, our list of [good "
 "first issues](https://github.com/pyodide/pyodide/labels/"
 "good%20first%20issue) is a great place to start."
 msgstr ""
 
-#: ../../../development/contributing.md:118
+#: ../../../development/contributing.md:127
 msgid ""
 "If you’d like to fix a currently-filed issue, please take a look at the "
 "comment thread on the issue to ensure no one is already working on it. If no "
@@ -242,12 +258,12 @@ msgid ""
 "from there."
 msgstr ""
 
-#: ../../../development/contributing.md:124
+#: ../../../development/contributing.md:133
 msgid ""
-"We use [pytest](https://pytest.org), driving [Selenium](https://www."
-"seleniumhq.org) as our testing framework. Every PR will automatically run "
-"through our tests, and our test framework will alert you on GitHub if your "
-"PR doesn’t pass all of them. If your PR fails a test, try to figure out "
+"We use [pytest](https://pytest.org), driving [Selenium](https://"
+"www.seleniumhq.org) as our testing framework. Every PR will automatically "
+"run through our tests, and our test framework will alert you on GitHub if "
+"your PR doesn’t pass all of them. If your PR fails a test, try to figure out "
 "whether or not you can update your code to make the test pass again, or ask "
 "for help. As a policy we will not accept a PR that fails any of our tests, "
 "and will likely ask you to add tests if your PR adds new functionality. "
@@ -257,26 +273,26 @@ msgid ""
 "help you get started on our test-writing journey."
 msgstr ""
 
-#: ../../../development/contributing.md:136
+#: ../../../development/contributing.md:145
 msgid ""
 "All code submissions should pass `make lint`. Python is checked with `ruff` "
 "(for linting and formatting) and `mypy`. JavaScript and TypeScript are "
 "checked with `biome`. C is checked with `clang-format`."
 msgstr ""
 
-#: ../../../development/contributing.md:140
+#: ../../../development/contributing.md:149
 msgid "Contributing to the “core” C Code"
 msgstr ""
 
-#: ../../../development/contributing.md:142
+#: ../../../development/contributing.md:151
 msgid "See {ref}`contributing-core`."
 msgstr ""
 
-#: ../../../development/contributing.md:144
+#: ../../../development/contributing.md:153
 msgid "Documentation"
 msgstr ""
 
-#: ../../../development/contributing.md:146
+#: ../../../development/contributing.md:155
 msgid ""
 "Documentation is a critical part of any open source project, and we are very "
 "welcome to any documentation improvements. Pyodide has a documentation "
@@ -289,11 +305,11 @@ msgid ""
 "latest/using/syntax.html#targets-and-cross-referencing)."
 msgstr ""
 
-#: ../../../development/contributing.md:155
+#: ../../../development/contributing.md:164
 msgid "Building the docs"
 msgstr ""
 
-#: ../../../development/contributing.md:157
+#: ../../../development/contributing.md:166
 msgid ""
 "From the directory `docs`, first install the Python dependencies with `pip "
 "install -r requirements-doc.txt`. You also need to install JsDoc, which is a "
@@ -303,74 +319,74 @@ msgid ""
 "start a file server, for instance `http-server`."
 msgstr ""
 
-#: ../../../development/contributing.md:164
+#: ../../../development/contributing.md:173
 msgid "Migrating patches"
 msgstr ""
 
-#: ../../../development/contributing.md:166
+#: ../../../development/contributing.md:175
 msgid ""
 "It often happens that patches need to be migrated between different versions "
 "of upstream packages."
 msgstr ""
 
-#: ../../../development/contributing.md:169
+#: ../../../development/contributing.md:178
 msgid "If patches fail to apply automatically, one solution can be to"
 msgstr ""
 
-#: ../../../development/contributing.md:171
+#: ../../../development/contributing.md:180
 msgid ""
 "Checkout the initial version of the upstream package in a separate repo, and "
 "create a branch from it."
 msgstr ""
 
-#: ../../../development/contributing.md:173
+#: ../../../development/contributing.md:182
 msgid "Add existing patches with `git apply <path.path>`"
 msgstr ""
 
-#: ../../../development/contributing.md:174
+#: ../../../development/contributing.md:183
 msgid ""
 "Checkout the new version of the upstream package and create a branch from it."
 msgstr ""
 
-#: ../../../development/contributing.md:175
+#: ../../../development/contributing.md:184
 msgid "Cherry-pick patches to the new version,"
 msgstr ""
 
-#: ../../../development/contributing.md:176
+#: ../../../development/contributing.md:185
 msgid "git cherry-pick <commit-hash>\n"
 msgstr ""
 
-#: ../../../development/contributing.md:179
+#: ../../../development/contributing.md:188
 msgid "and resolve conflicts."
 msgstr ""
 
-#: ../../../development/contributing.md:180
+#: ../../../development/contributing.md:189
 msgid "Re-export last `N` commits as patches e.g."
 msgstr ""
 
-#: ../../../development/contributing.md:181
+#: ../../../development/contributing.md:190
 msgid "git format-patch -<N> -N --no-stat HEAD -o <out_dir>\n"
 msgstr ""
 
-#: ../../../development/contributing.md:185
+#: ../../../development/contributing.md:194
 msgid "Maintainer information"
 msgstr ""
 
-#: ../../../development/contributing.md:187
+#: ../../../development/contributing.md:196
 msgid ""
 "For information about making releases see {ref}`maintainer-information`."
 msgstr ""
 
-#: ../../../development/contributing.md:189
+#: ../../../development/contributing.md:198
 msgid "License"
 msgstr ""
 
-#: ../../../development/contributing.md:191
+#: ../../../development/contributing.md:200
 msgid ""
 "All contributions to Pyodide will be licensed under the [Mozilla Public "
 "License 2.0 (MPL 2.0)](https://www.mozilla.org/en-US/MPL/2.0/). This is "
 "considered a \"weak copyleft\" license. Check out the [tl;drLegal entry][] "
-"for more information, as well as Mozilla's [MPL 2.0 FAQ](https://www.mozilla."
-"org/en-US/MPL/2.0/FAQ/) if you need further clarification on what is and "
-"isn't permitted."
+"for more information, as well as Mozilla's [MPL 2.0 FAQ](https://"
+"www.mozilla.org/en-US/MPL/2.0/FAQ/) if you need further clarification on "
+"what is and isn't permitted."
 msgstr ""

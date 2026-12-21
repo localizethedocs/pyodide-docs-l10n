@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -156,35 +156,36 @@ msgstr ""
 msgid "Period"
 msgstr ""
 
-#: ../../../project/about.md:66 ../../../project/about.md:70
+#: ../../../project/about.md:68 ../../../project/about.md:71
 msgid "Cloudflare, Inc."
 msgstr ""
 
-#: ../../../project/about.md:66
+#: ../../../project/about.md:68
 msgid "Gyeongjae Choi"
 msgstr ""
 
-#: ../../../project/about.md:66 ../../../project/about.md:70
+#: ../../../project/about.md:68 ../../../project/about.md:69
+#: ../../../project/about.md:71 ../../../project/about.md:72
 msgid "Employer-sponsored time"
 msgstr ""
 
-#: ../../../project/about.md:66
+#: ../../../project/about.md:68
 msgid "2025–Present"
 msgstr ""
 
-#: ../../../project/about.md:66
+#: ../../../project/about.md:69
 msgid "Quansight Labs"
 msgstr ""
 
-#: ../../../project/about.md:66 ../../../project/about.md:70
+#: ../../../project/about.md:69 ../../../project/about.md:70
 msgid "Agriya Khetarpal"
 msgstr ""
 
-#: ../../../project/about.md:66
+#: ../../../project/about.md:69
 msgid "2024–Present"
 msgstr ""
 
-#: ../../../project/about.md:66
+#: ../../../project/about.md:70
 msgid ""
 "Chan Zuckerberg Initiative (CZI) [2022-316713](https://blog.scientific-"
 "python.org/scientific-python/2022-czi-grant/)"
@@ -198,23 +199,24 @@ msgstr ""
 msgid "2024–2025"
 msgstr ""
 
-#: ../../../project/about.md:70 ../../../project/about.md:73
+#: ../../../project/about.md:71 ../../../project/about.md:72
+#: ../../../project/about.md:73
 msgid "Robert Hood Chatham"
 msgstr ""
 
-#: ../../../project/about.md:70
+#: ../../../project/about.md:71
 msgid "2023–Present"
 msgstr ""
 
-#: ../../../project/about.md:70
+#: ../../../project/about.md:72
 msgid "Anaconda, Inc."
 msgstr ""
 
-#: ../../../project/about.md:70
+#: ../../../project/about.md:72
 msgid "2023"
 msgstr ""
 
-#: ../../../project/about.md:70
+#: ../../../project/about.md:73
 msgid ""
 "NSF Grant [DMS–2002087](https://www.nsf.gov/awardsearch/showAward?"
 "AWD_ID=2002087)"
@@ -228,7 +230,7 @@ msgstr ""
 msgid "2020–2022"
 msgstr ""
 
-#: ../../../project/about.md:73
+#: ../../../project/about.md:74
 msgid "Symerio ([symerio.com](https://www.symerio.com/))"
 msgstr ""
 
@@ -244,23 +246,23 @@ msgstr ""
 msgid "2020–2023"
 msgstr ""
 
-#: ../../../project/about.md:74
+#: ../../../project/about.md:75
 msgid "Mozilla Corporation"
 msgstr ""
 
-#: ../../../project/about.md:74
+#: ../../../project/about.md:75
 msgid "Michael Droettboom"
 msgstr ""
 
-#: ../../../project/about.md:74
+#: ../../../project/about.md:75
 msgid "Core development support"
 msgstr ""
 
-#: ../../../project/about.md:74
+#: ../../../project/about.md:75
 msgid "2018–2020"
 msgstr ""
 
-#: ../../../project/about.md:74
+#: ../../../project/about.md:76
 msgid "Nexedi ([nexedi.com](https://www.nexedi.com/))"
 msgstr ""
 

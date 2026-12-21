@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pyodide 314.1.0.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:20+0000\n"
+"POT-Creation-Date: 2026-12-21 18:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -98,110 +98,111 @@ msgid ""
 msgstr ""
 
 #: ../../../usage/index.md:51
-msgid ""
-"Currently, Pyodide is being tested against the following browser versions, "
-"so we recommend using a browser version at least equal to or higher than "
-"these."
+msgid "Pyodide requires at least the following browser versions:"
 msgstr ""
 
-#: ../../../usage/index.md:54
+#: ../../../usage/index.md:53
 msgid "Browser"
 msgstr ""
 
-#: ../../../usage/index.md:54
+#: ../../../usage/index.md:53
 msgid "Version"
 msgstr ""
 
-#: ../../../usage/index.md:54
+#: ../../../usage/index.md:53
 msgid "Release date"
 msgstr ""
 
-#: ../../../usage/index.md:54
+#: ../../../usage/index.md:55
 msgid "Firefox"
 msgstr ""
 
-#: ../../../usage/index.md:54
-msgid "112"
+#: ../../../usage/index.md:55
+msgid "124"
 msgstr ""
 
-#: ../../../usage/index.md:54
-msgid "11 April 2023"
+#: ../../../usage/index.md:55
+msgid "19 March 2024"
 msgstr ""
 
-#: ../../../usage/index.md:54
+#: ../../../usage/index.md:56
 msgid "Chrome"
 msgstr ""
 
-#: ../../../usage/index.md:54
-msgid "29 March 2023"
+#: ../../../usage/index.md:56
+msgid "119"
 msgstr ""
 
-#: ../../../usage/index.md:54
+#: ../../../usage/index.md:56
+msgid "31 October 2023"
+msgstr ""
+
+#: ../../../usage/index.md:57
 msgid "Safari"
 msgstr ""
 
-#: ../../../usage/index.md:54
-msgid "16.4"
+#: ../../../usage/index.md:57
+msgid "17.4"
 msgstr ""
 
-#: ../../../usage/index.md:54
-msgid "27 March 2023"
+#: ../../../usage/index.md:57
+msgid "5 March 2024"
 msgstr ""
 
-#: ../../../usage/index.md:60
+#: ../../../usage/index.md:59
 msgid "Web Workers"
 msgstr ""
 
-#: ../../../usage/index.md:62
+#: ../../../usage/index.md:61
 msgid ""
 "By default, WebAssembly runs in the main browser thread, and it can make UI "
 "non-responsive for long-running computations."
 msgstr ""
 
-#: ../../../usage/index.md:65
+#: ../../../usage/index.md:64
 msgid ""
 "To avoid this situation, one solution is to run {ref}`Pyodide in a WebWorker "
 "<using_from_webworker>`."
 msgstr ""
 
-#: ../../../usage/index.md:68
+#: ../../../usage/index.md:67
 msgid ""
 "It's also possible to run {ref}`Pyodide in a Service Worker "
 "<using_from_service_worker>`."
 msgstr ""
 
-#: ../../../usage/index.md:70
+#: ../../../usage/index.md:69
 msgid ""
 "If you're not sure whether you need web workers or service workers, here's "
 "an [overview and comparison of the two](https://web.dev/workers-overview/)."
 msgstr ""
 
-#: ../../../usage/index.md:73
+#: ../../../usage/index.md:72
 msgid "Node.js"
 msgstr ""
 
-#: ../../../usage/index.md:76
+#: ../../../usage/index.md:75
 msgid ""
-"Starting with Pyodide 0.25.0, Node.js < 18 is no longer officially "
-"supported. Older versions of Node.js might still work, but they are not "
-"tested or guaranteed to work."
+"Starting with Pyodide 314.1.0, Node.js 22.3 or newer is required. Pyodide "
+"uses `process.getBuiltinModule()`, which older versions of Node.js do not "
+"have."
 msgstr ""
 
-#: ../../../usage/index.md:80
+#: ../../../usage/index.md:79
 msgid ""
 "It is possible to install the [Pyodide npm package](https://www.npmjs.com/"
 "package/pyodide) in Node.js."
 msgstr ""
 
-#: ../../../usage/index.md:83
+#: ../../../usage/index.md:82
 msgid "$ npm install pyodide\n"
 msgstr ""
 
-#: ../../../usage/index.md:87
+#: ../../../usage/index.md:86
 msgid "Once installed, you can run the following simple script:"
 msgstr ""
 
-#: ../../../usage/index.md:89
+#: ../../../usage/index.md:88
 msgid ""
 "// hello_python.mjs\n"
 "import { loadPyodide } from \"pyodide\";\n"
@@ -215,19 +216,19 @@ msgid ""
 "console.log(\"Python says that 1+1 =\", result);\n"
 msgstr ""
 
-#: ../../../usage/index.md:102
+#: ../../../usage/index.md:101
 msgid ""
 "$ node hello_python.mjs\n"
 "Python says that 1+1= 2\n"
 msgstr ""
 
-#: ../../../usage/index.md:107
+#: ../../../usage/index.md:106
 msgid ""
 "Or you can use the REPL. To start the Node.js REPL with support for top "
 "level await, use `node --experimental-repl-await`:"
 msgstr ""
 
-#: ../../../usage/index.md:110
+#: ../../../usage/index.md:109
 msgid ""
 "$ node --experimental-repl-await\n"
 "Welcome to Node.js v18.5.0.\n"

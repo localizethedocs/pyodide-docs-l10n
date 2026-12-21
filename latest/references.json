@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 00:04:08 +0900",
-      "hash" : "9437804f861a401d4d230d6b6a88d768774015d2",
-      "title" : "TST Run more cmdline runner tests in Windows (#6608)"
+      "date" : "2026-12-22 00:47:10 +0900",
+      "hash" : "1d08f67ccba65bc6d8f150eba551021f567013e0",
+      "title" : "Update http headers type from dict to email.Message (#6303)"
     }
   },
   "type" : "branch",
